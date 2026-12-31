@@ -2,7 +2,13 @@ from copy import deepcopy
 import unittest
 from unittest.mock import patch
 
-from scripts.update_results import EVENT_KEY, normalize_results, race_key, update_dataset
+from scripts.update_results import (
+    EVENT_KEY,
+    discover_eqtiming_events,
+    normalize_results,
+    race_key,
+    update_dataset,
+)
 
 
 class NormalizeResultsTests(unittest.TestCase):
@@ -123,6 +129,27 @@ class NormalizeResultsTests(unittest.TestCase):
         self.assertEqual([race["name"] for race in races], ["1 km", "3 km"])
         self.assertEqual([race["distanceMeters"] for race in races], [1000, 3000])
         self.assertTrue(all(race["dataStatus"] == "complete" for race in races))
+
+    def test_discovery_queries_the_full_season_and_deduplicates_events(self):
+        repeated = {
+            "Id": 80385,
+            "Name": "Juleskirennet 2025",
+            "Date": "2025-12-27T00:00:00",
+            "Published": True,
+        }
+        with patch(
+            "scripts.update_results.post_json",
+            side_effect=[[repeated]] + [[] for _ in range(11)],
+        ) as post:
+            events = discover_eqtiming_events()
+
+        self.assertEqual([event["Id"] for event in events], [80385])
+        self.assertEqual(post.call_count, 12)
+        for call in post.call_args_list:
+            body = call.args[1]
+            self.assertEqual(body["federationIds"], [32])
+            self.assertEqual(body["sportIds"], [2])
+            self.assertEqual(body["regionIds"], [4732])
 
 
 if __name__ == "__main__":

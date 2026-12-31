@@ -2,6 +2,8 @@ import json
 import re
 import tempfile
 import time
+from calendar import monthrange
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -17,10 +19,19 @@ EVENT_KEY = f"eqtiming:{EVENT_ID}"
 PAGE_LIMIT = 1000
 MAX_ATTEMPTS = 3
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
+SEASON_START = "2025-07-01"
+SEASON_END = "2026-06-30"
+NORWEGIAN_SKI_FEDERATION_ID = 32
+CROSS_COUNTRY_SPORT_ID = 2
+SOUTH_TRONDELAG_REGION_ID = 4732
 
 
-def race_key(race_id):
-    return f"{EVENT_KEY}:{race_id}"
+def event_key(event_id):
+    return f"eqtiming:{event_id}"
+
+
+def race_key(race_id, event_id=EVENT_ID):
+    return f"{event_key(event_id)}:{race_id}"
 
 
 def fetch_json(path, params=None):
@@ -62,6 +73,88 @@ def fetch_json(path, params=None):
     return payload
 
 
+def post_json(path, payload):
+    request = Request(
+        f"{API_BASE_URL}{path}",
+        data=json.dumps(payload).encode("utf-8"),
+        method="POST",
+        headers={
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "User-Agent": "xcresults-data-import/1.0",
+        },
+    )
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            with urlopen(request, timeout=30) as response:
+                result = json.load(response)
+            break
+        except HTTPError as error:
+            if error.code not in RETRYABLE_HTTP_CODES or attempt == MAX_ATTEMPTS - 1:
+                raise RuntimeError(
+                    f"eTiming returned HTTP {error.code} for {path}"
+                ) from error
+            try:
+                delay = max(0, min(float(error.headers.get("Retry-After")), 30))
+            except (TypeError, ValueError):
+                delay = 2**attempt
+        except URLError as error:
+            if attempt == MAX_ATTEMPTS - 1:
+                raise RuntimeError(
+                    f"Could not reach eTiming for {path}: {error.reason}"
+                ) from error
+            delay = 2**attempt
+        time.sleep(delay)
+
+    if not isinstance(result, list):
+        raise RuntimeError(f"Expected a JSON array from eTiming for {path}")
+    return result
+
+
+def discover_eqtiming_events():
+    discovered = {}
+    start = date.fromisoformat(SEASON_START)
+    end = date.fromisoformat(SEASON_END)
+    cursor = start
+
+    while cursor <= end:
+        month_end = date(
+            cursor.year,
+            cursor.month,
+            monthrange(cursor.year, cursor.month)[1],
+        )
+        chunk_end = min(month_end, end)
+        print(
+            f"Discovering eTiming events {cursor.isoformat()} to {chunk_end.isoformat()}",
+            flush=True,
+        )
+        summaries = post_json(
+            "/events/search",
+            {
+                "dateFrom": cursor.isoformat(),
+                "dateTo": chunk_end.isoformat(),
+                "federationIds": [NORWEGIAN_SKI_FEDERATION_ID],
+                "sportIds": [CROSS_COUNTRY_SPORT_ID],
+                "regionIds": [SOUTH_TRONDELAG_REGION_ID],
+            },
+        )
+        for summary in summaries:
+            event_id = summary.get("Id")
+            if event_id is None:
+                continue
+            if summary.get("Published") is False:
+                continue
+            event_id = str(event_id)
+            discovered[event_id] = summary
+
+        if cursor.month == 12:
+            cursor = date(cursor.year + 1, 1, 1)
+        else:
+            cursor = date(cursor.year, cursor.month + 1, 1)
+
+    return sorted(discovered.values(), key=lambda item: (item.get("Date") or "", item.get("Id") or 0))
+
+
 def fetch_items(path, params=None):
     query = dict(params or {})
     query.update({"startAt": 0, "limit": PAGE_LIMIT})
@@ -71,11 +164,32 @@ def fetch_items(path, params=None):
 
     if not isinstance(items, list) or not isinstance(total_count, int):
         raise RuntimeError(f"Unexpected paginated response from eTiming for {path}")
-    if len(items) != total_count:
+
+    if total_count == 0:
+        return items
+
+    all_items = list(items)
+    start_at = len(items)
+    while len(all_items) < total_count:
+        query["startAt"] = start_at
+        payload = fetch_json(path, query)
+        page_items = payload.get("Items")
+        page_total = payload.get("TotalCount")
+        if not isinstance(page_items, list) or not isinstance(page_total, int):
+            raise RuntimeError(
+                f"Unexpected paginated response from eTiming for {path}"
+            )
+        if not page_items:
+            break
+        all_items.extend(page_items)
+        start_at += len(page_items)
+
+    if len(all_items) != total_count:
         raise RuntimeError(
-            f"Incomplete eTiming response for {path}: received {len(items)} of {total_count}"
+            f"Incomplete eTiming response for {path}: "
+            f"received {len(all_items)} of {total_count}"
         )
-    return items
+    return all_items
 
 
 def distance_in_meters(name):
@@ -139,8 +253,7 @@ def normalize_results(rows, contestants, categories, result_race_key):
             ) or None
         club = person.get("ClubTeamFormatted") or person.get("ClubFreetext") or None
 
-        normalized.append(
-            {
+        result = {
                 "id": f"{result_race_key}:{participant_id}",
                 "sourceParticipantId": participant_id,
                 "sourceCategoryId": category_id,
@@ -151,14 +264,12 @@ def normalize_results(rows, contestants, categories, result_race_key):
                 "timeMs": time_ms,
                 "status": "finished" if time_ms is not None else "unknown",
             }
-        )
-
-    if len({result["id"] for result in normalized}) != len(normalized):
-        raise ValueError("Duplicate normalized result IDs")
+        if not any(existing["id"] == result["id"] for existing in normalized):
+            normalized.append(result)
     return normalized
 
 
-def make_race_record(source_race, results, previous_race=None):
+def make_race_record(source_race, results, event_id=EVENT_ID, previous_race=None):
     source_race_id = str(source_race["ID"])
     name = source_race.get("Name") or (previous_race or {}).get("name")
     distance_meters = distance_in_meters(name)
@@ -173,10 +284,10 @@ def make_race_record(source_race, results, previous_race=None):
         notes.append(f"{missing_times} resultatlinje(r) mangler gyldig sluttid.")
 
     return {
-        "id": race_key(source_race_id),
+        "id": race_key(source_race_id, event_id),
         "sourceRaceId": source_race_id,
         "sourceUrl": (
-            f"{API_BASE_URL}/events/{EVENT_ID}/races/"
+            f"{API_BASE_URL}/events/{event_id}/races/"
             f"{source_race_id}/results/overall"
         ),
         "name": name,
@@ -187,102 +298,182 @@ def make_race_record(source_race, results, previous_race=None):
     }
 
 
-def update_dataset(data):
-    event = next((item for item in data["events"] if item.get("id") == EVENT_KEY), None)
-    if event is None:
-        raise ValueError(f"Dataset does not contain event {EVENT_KEY}")
-
-    source_event = fetch_json(f"/events/{EVENT_ID}")
-    source_categories = source_event.get("Categories")
-    if not isinstance(source_categories, list):
-        raise RuntimeError("eTiming event response is missing Categories")
-    source_races = source_event.get("Races")
-    if not isinstance(source_races, list):
-        raise RuntimeError("eTiming event response is missing Races")
-    categories = {
-        str(category["ID"]): category["Name"]
-        for category in source_categories
-        if category.get("ID") is not None and category.get("Name")
+def update_dataset(data, source_event_summaries=None):
+    previous_eqtiming_events = {
+        str(
+            item.get("source", {}).get("eventId")
+            or (item.get("id") or "").removeprefix("eqtiming:")
+        ): item
+        for item in data["events"]
+        if (
+            item.get("source", {}).get("provider") == "eqtiming"
+            or str(item.get("id") or "").startswith("eqtiming:")
+        )
+        and (
+            item.get("source", {}).get("eventId")
+            or str(item.get("id") or "").startswith("eqtiming:")
+        )
     }
 
-    if source_event.get("Name"):
-        event["name"] = source_event["Name"]
-    venue = source_event.get("Venue")
-    if isinstance(venue, dict):
-        event["location"] = {
-            "name": venue.get("Name"),
-            "countryCode": venue.get("Country"),
+    if source_event_summaries is None:
+        source_event_summaries = [{"Id": int(EVENT_ID), "Date": "2025-12-27"}]
+
+    refreshed_events = []
+    total_races = 0
+    total_results = 0
+    for summary in source_event_summaries:
+        event_id = str(summary["Id"])
+        source_event = fetch_json(f"/events/{event_id}")
+        source_categories = source_event.get("Categories")
+        if not isinstance(source_categories, list):
+            raise RuntimeError(
+                f"eTiming event {event_id} response is missing Categories"
+            )
+        source_races = source_event.get("Races")
+        if not isinstance(source_races, list):
+            raise RuntimeError(f"eTiming event {event_id} response is missing Races")
+        categories = {
+            str(category["ID"]): category["Name"]
+            for category in source_categories
+            if category.get("ID") is not None and category.get("Name")
         }
 
-    previous_races = {
-        race["sourceRaceId"]: race
-        for race in event.get("races", [])
-        if race.get("sourceRaceId")
-    }
-    refreshed_races = []
-    total_results = 0
-    for source_race in source_races:
-        source_race_id = source_race.get("ID")
-        category_ids = source_race.get("CategoryIDs") or []
-        if source_race.get("IsPublic") is False or not category_ids:
-            continue
-        if source_race_id is None:
-            raise RuntimeError("eTiming race is missing its source ID")
-        source_race_id = str(source_race_id)
-        allowed_category_ids = {str(category_id) for category_id in category_ids}
-        print(
-            f"Refreshing eTiming race {source_race.get('Name') or source_race_id}",
-            flush=True,
-        )
-
-        result_path = f"/events/{EVENT_ID}/races/{source_race_id}/results/overall"
-        rows = fetch_items(result_path)
-        if not rows:
-            raise RuntimeError(
-                f"eTiming returned no results for race {source_race_id}; "
-                "keeping the existing dataset"
-            )
-        if any(str(row.get("CategoryID")) not in allowed_category_ids for row in rows):
-            raise RuntimeError(
-                f"eTiming returned an unexpected category for race {source_race_id}"
+        previous_event = previous_eqtiming_events.get(event_id)
+        previous_races = {
+            race["sourceRaceId"]: race
+            for race in (previous_event or {}).get("races", [])
+            if race.get("sourceRaceId")
+        }
+        refreshed_races = []
+        contestants = None
+        for source_race in source_races:
+            source_race_id = source_race.get("ID")
+            category_ids = source_race.get("CategoryIDs") or []
+            if source_race.get("IsPublic") is False or not category_ids:
+                continue
+            if source_race_id is None:
+                raise RuntimeError(
+                    f"eTiming race is missing its source ID in event {event_id}"
+                )
+            source_race_id = str(source_race_id)
+            allowed_category_ids = {str(category_id) for category_id in category_ids}
+            print(
+                f"Refreshing eTiming event {event_id} race "
+                f"{source_race.get('Name') or source_race_id}",
+                flush=True,
             )
 
-        contestants = fetch_items(
-            f"/events/{EVENT_ID}/contestants",
-            {"raceId": source_race_id},
-        )
-        results = normalize_results(
-            rows,
-            contestants,
-            categories,
-            race_key(source_race_id),
-        )
-        if len(results) != len(rows):
-            raise RuntimeError(
-                f"Could not normalize every result for race {source_race_id}"
-            )
+            result_path = f"/events/{event_id}/races/{source_race_id}/results/overall"
+            rows = fetch_items(result_path)
+            if not rows:
+                results = []
+            else:
+                if any(
+                    str(row.get("CategoryID")) not in allowed_category_ids
+                    for row in rows
+                ):
+                    raise RuntimeError(
+                        f"eTiming returned an unexpected category for race "
+                        f"{source_race_id} in event {event_id}"
+                    )
 
-        refreshed_races.append(
-            make_race_record(
+                if contestants is None:
+                    contestants = fetch_items(f"/events/{event_id}/contestants")
+                results = normalize_results(
+                    rows,
+                    contestants,
+                    categories,
+                    race_key(source_race_id, event_id),
+                )
+                unique_participant_ids = {
+                    str(row.get("ContestantID"))
+                    for row in rows
+                    if row.get("ContestantID") is not None
+                }
+                normalized_participant_ids = {
+                    result["sourceParticipantId"] for result in results
+                }
+                if normalized_participant_ids != unique_participant_ids:
+                    raise RuntimeError(
+                        f"Could not normalize every participant for race "
+                        f"{source_race_id} in event {event_id}"
+                    )
+
+            race_record = make_race_record(
                 source_race,
                 results,
+                event_id,
                 previous_races.get(source_race_id),
             )
+            if not rows:
+                race_record["dataStatus"] = "source-only"
+                race_record["notes"] = [
+                    "Kilden oppgir foreløpig ingen resultatlinjer for dette løpet."
+                ]
+            refreshed_races.append(race_record)
+            total_results += len(results)
+
+        if not refreshed_races:
+            continue
+
+        refreshed_races.sort(
+            key=lambda race: (
+                race["distanceMeters"] is None,
+                race["distanceMeters"] or 0,
+                race["name"] or "",
+            )
         )
-        total_results += len(results)
+        date_value = summary.get("Date")
+        if isinstance(date_value, str):
+            date_value = date_value[:10]
+        source_event_date = source_event.get("EventDate")
+        if isinstance(source_event_date, str):
+            date_value = source_event_date[:10]
 
-    if not refreshed_races:
-        raise RuntimeError("eTiming returned no categorized races; keeping the existing dataset")
+        venue = source_event.get("Venue")
+        location = None
+        if isinstance(venue, dict):
+            location = {
+                "name": venue.get("Name"),
+                "countryCode": venue.get("Country"),
+            }
 
-    refreshed_races.sort(
-        key=lambda race: (
-            race["distanceMeters"] is None,
-            race["distanceMeters"] or 0,
-            race["name"] or "",
+        refreshed_events.append(
+            {
+                "id": event_key(event_id),
+                "source": {
+                    "provider": "eqtiming",
+                    "eventId": event_id,
+                    "url": f"{API_BASE_URL}/events/{event_id}",
+                },
+                "name": source_event.get("Name") or summary.get("Name"),
+                "date": date_value,
+                "location": location,
+                "races": refreshed_races,
+            }
+        )
+        total_races += len(refreshed_races)
+
+    if not refreshed_events:
+        raise RuntimeError(
+            "eTiming returned no public categorized events; keeping the existing dataset"
+        )
+
+    refreshed_events.sort(
+        key=lambda event: (
+            event["date"] or "",
+            event["name"] or "",
         )
     )
-    event["races"] = refreshed_races
-    return len(refreshed_races), total_results
+    data["events"] = refreshed_events + [
+        event
+        for event in data["events"]
+        if (
+            event.get("source", {}).get("provider") != "eqtiming"
+            and not str(event.get("id") or "").startswith("eqtiming:")
+        )
+    ]
+    return total_races, total_results
 
 
 def write_json_atomically(path, data):
@@ -306,7 +497,12 @@ def write_json_atomically(path, data):
 
 def main():
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    race_count, result_count = update_dataset(data)
+    source_event_summaries = discover_eqtiming_events()
+    print(
+        f"Found {len(source_event_summaries)} eTiming events in the 2025/2026 season",
+        flush=True,
+    )
+    race_count, result_count = update_dataset(data, source_event_summaries)
     write_json_atomically(DATA_PATH, data)
     print(
         f"Updated {result_count} results across {race_count} eTiming races in "

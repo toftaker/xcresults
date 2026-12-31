@@ -24,6 +24,6 @@ Frontend er statisk og kan publiseres direkte med GitHub Pages. Kjør lokalt fra
 
 ## Regelmessig oppdatering
 
-Kjør `python3 scripts/update_results.py` for å hente eTiming-rennet lokalt. Jobben oppdaterer den kjente prøven (arrangement 80385) og alle offentlige renn med aldersklasser, kobler resultatene til deltakerne og avbryter hvis en resultatliste er ufullstendig eller deltaker-ID/startnummer ikke stemmer. Juleskirennet har resultatrenn på 1, 2, 3, 5 og 10 km. Øvrige arrangement i JSON-filen, inkludert NSF-Timing-prøven, bevares.
+Kjør `python3 scripts/update_results.py` for å hente eTiming-renn lokalt. Importeren søker etter publiserte langrennarrangement fra Sør-Trøndelag skikrets måned for måned i sesongen 2025/2026, og oppdaterer alle offentlige renn med aldersklasser. Den kobler resultatene til deltakerne og avbryter hvis en resultatliste er ufullstendig eller deltaker-ID/startnummer ikke stemmer. Arrangementer som ennå ikke har resultater registreres som `source-only`. Øvrige arrangement i JSON-filen, inkludert NSF-Timing-prøven, bevares.
 
 GitHub Actions-jobben i `.github/workflows/update-results.yml` kjører ukentlig mandag kl. 05:15 UTC og kan også startes manuelt fra fanen Actions. Den committer bare når dataene faktisk er endret. Jobben bruker ingen API-nøkkel; NSF-Timing og Liveres er foreløpig ikke automatisert.
