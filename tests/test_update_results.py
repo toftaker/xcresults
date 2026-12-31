@@ -1,0 +1,129 @@
+from copy import deepcopy
+import unittest
+from unittest.mock import patch
+
+from scripts.update_results import EVENT_KEY, normalize_results, race_key, update_dataset
+
+
+class NormalizeResultsTests(unittest.TestCase):
+    def setUp(self):
+        self.participant_id = 9_007_199_254_740_993
+        self.contestants = [
+            {
+                "ID": self.participant_id,
+                "FullnameFormatted": "Test Athlete",
+                "ClubTeamFormatted": "Test Club",
+                "Bibs": [7, 8],
+            }
+        ]
+        self.categories = {"123": "J 9 år"}
+
+    def make_row(self, elapsed_ms=1234000):
+        return {
+            "ContestantID": self.participant_id,
+            "CategoryID": 123,
+            "Bib": 7,
+            "Time": {"ElapsedTime": elapsed_ms},
+            "Rank": {"RankCategory": None},
+        }
+
+    def test_joins_participant_and_keeps_source_id_as_text(self):
+        result = normalize_results(
+            [self.make_row()],
+            self.contestants,
+            self.categories,
+            race_key("328166"),
+        )[0]
+
+        self.assertEqual(result["sourceParticipantId"], str(self.participant_id))
+        self.assertEqual(result["category"], "J 9 år")
+        self.assertEqual(result["athlete"], {"name": "Test Athlete", "club": "Test Club"})
+        self.assertEqual(result["timeMs"], 1234000)
+        self.assertIsNone(result["place"])
+
+    def test_zero_time_is_unknown_not_a_finish_time(self):
+        result = normalize_results(
+            [self.make_row(elapsed_ms=0)],
+            self.contestants,
+            self.categories,
+            race_key("328166"),
+        )[0]
+
+        self.assertIsNone(result["timeMs"])
+        self.assertEqual(result["status"], "unknown")
+
+    def test_rejects_participant_bib_mismatch(self):
+        row = self.make_row()
+        row["Bib"] = 99
+
+        with self.assertRaisesRegex(ValueError, "Bib mismatch"):
+            normalize_results(
+                [row],
+                self.contestants,
+                self.categories,
+                race_key("328166"),
+            )
+
+    def test_update_preserves_other_provider_events(self):
+        nsf_event = {"id": "nsf-timing:2446", "name": None, "races": []}
+        data = {
+            "events": [
+                {
+                    "id": EVENT_KEY,
+                    "name": "Old event name",
+                    "location": None,
+                    "races": [
+                        {
+                            "id": race_key("328166"),
+                            "sourceRaceId": "328166",
+                            "results": [],
+                            "dataStatus": "partial",
+                            "notes": [],
+                        }
+                    ],
+                },
+                deepcopy(nsf_event),
+            ]
+        }
+        source_responses = [
+            {
+                "Name": "Updated event name",
+                "Categories": [
+                    {"ID": 123, "Name": "J 9 år"},
+                    {"ID": 124, "Name": "J 10 år"},
+                ],
+                "Venue": {"Name": "Test venue", "Country": "NOR"},
+                "Races": [
+                    {"ID": 328151, "Name": "Fristil", "CategoryIDs": [], "IsPublic": True},
+                    {"ID": 328166, "Name": "1 km", "CategoryIDs": [123], "IsPublic": True},
+                    {"ID": 328167, "Name": "3 km", "CategoryIDs": [124], "IsPublic": True},
+                ],
+            },
+            {"Items": [self.make_row()], "TotalCount": 1},
+            {"Items": self.contestants, "TotalCount": 1},
+            {
+                "Items": [
+                    {
+                        **self.make_row(),
+                        "Bib": 8,
+                        "CategoryID": 124,
+                    }
+                ],
+                "TotalCount": 1,
+            },
+            {"Items": self.contestants, "TotalCount": 1},
+        ]
+
+        with patch("scripts.update_results.fetch_json", side_effect=source_responses):
+            count = update_dataset(data)
+
+        self.assertEqual(count, (2, 2))
+        self.assertEqual(data["events"][1], nsf_event)
+        races = data["events"][0]["races"]
+        self.assertEqual([race["name"] for race in races], ["1 km", "3 km"])
+        self.assertEqual([race["distanceMeters"] for race in races], [1000, 3000])
+        self.assertTrue(all(race["dataStatus"] == "complete" for race in races))
+
+
+if __name__ == "__main__":
+    unittest.main()

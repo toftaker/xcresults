@@ -1,0 +1,4603 @@
+{
+  "schemaVersion": "1.0.0",
+  "season": {
+    "id": "2025-2026",
+    "name": "2025/2026",
+    "startDate": "2025-07-01",
+    "endDate": "2026-06-30"
+  },
+  "events": [
+    {
+      "id": "eqtiming:80385",
+      "source": {
+        "provider": "eqtiming",
+        "eventId": "80385",
+        "url": "https://www.eqtiming.com/api/events/80385"
+      },
+      "name": "Juleskirennet 2025 - SPB1 Cup 2",
+      "date": "2025-12-27",
+      "location": {
+        "name": "Knyken Skisenter",
+        "countryCode": "NOR"
+      },
+      "races": [
+        {
+          "id": "eqtiming:80385:328166",
+          "sourceRaceId": "328166",
+          "sourceUrl": "https://www.eqtiming.com/api/events/80385/races/328166/results/overall",
+          "name": "1 km",
+          "distanceMeters": 1000,
+          "dataStatus": "complete",
+          "notes": [
+            "Alle 53 resultatlinjene fra kilden er med.",
+            "Kilden oppgir ikke plassering for disse klassene.",
+            "1 resultatlinje(r) mangler gyldig sluttid."
+          ],
+          "results": [
+            {
+              "id": "eqtiming:80385:328166:4565520144034273",
+              "sourceParticipantId": "4565520144034273",
+              "sourceCategoryId": "1230168",
+              "bib": 53,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Kaja Ansnes",
+                "club": "Rindal IL"
+              },
+              "place": null,
+              "timeMs": 382000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6250191941495700",
+              "sourceParticipantId": "6250191941495700",
+              "sourceCategoryId": "1230160",
+              "bib": 47,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Ada Snildal Asphjell",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 289000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6340338296764831",
+              "sourceParticipantId": "6340338296764831",
+              "sourceCategoryId": "1230160",
+              "bib": 48,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Iben Aune",
+                "club": "Skaun IL"
+              },
+              "place": null,
+              "timeMs": 350000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5540303660180410",
+              "sourceParticipantId": "5540303660180410",
+              "sourceCategoryId": "1230172",
+              "bib": 11,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Peder Aunehaugen",
+                "club": "Selbu IL"
+              },
+              "place": null,
+              "timeMs": 268000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6422903612666347",
+              "sourceParticipantId": "6422903612666347",
+              "sourceCategoryId": "1230172",
+              "bib": 13,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Theodor Bergmann",
+                "club": "Heimdal-Ski"
+              },
+              "place": null,
+              "timeMs": 299000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5434454714397112",
+              "sourceParticipantId": "5434454714397112",
+              "sourceCategoryId": "1230160",
+              "bib": 46,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Mathilde Berdal Bergsrønning",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 283000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5715453508324814",
+              "sourceParticipantId": "5715453508324814",
+              "sourceCategoryId": "1230162",
+              "bib": 35,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Heine Eidnes",
+                "club": "Strindheim IL"
+              },
+              "place": null,
+              "timeMs": 355000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6107112621784752",
+              "sourceParticipantId": "6107112621784752",
+              "sourceCategoryId": "1230172",
+              "bib": 10,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Marius Sandrød Estil",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 235000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5238748666024906",
+              "sourceParticipantId": "5238748666024906",
+              "sourceCategoryId": "1230168",
+              "bib": 56,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Pia Solhus Fagerholt",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 354000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5995794267004828",
+              "sourceParticipantId": "5995794267004828",
+              "sourceCategoryId": "1230168",
+              "bib": 55,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Ine Avdal Falch",
+                "club": "Utleira IL"
+              },
+              "place": null,
+              "timeMs": 330000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6662729671158775",
+              "sourceParticipantId": "6662729671158775",
+              "sourceCategoryId": "1230168",
+              "bib": 52,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Amanda Hoff Fernandes",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 478000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5128143433398772",
+              "sourceParticipantId": "5128143433398772",
+              "sourceCategoryId": "1230162",
+              "bib": 38,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Nicolai Ulsund Flaaøien",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 290000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5576782180445611",
+              "sourceParticipantId": "5576782180445611",
+              "sourceCategoryId": "1230172",
+              "bib": 15,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Enok Husby Grandetrø",
+                "club": "Skaun IL"
+              },
+              "place": null,
+              "timeMs": 251000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5593630331828042",
+              "sourceParticipantId": "5593630331828042",
+              "sourceCategoryId": "1230168",
+              "bib": 59,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Ane Haugen",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": null,
+              "timeMs": 380000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5822568630704757",
+              "sourceParticipantId": "5822568630704757",
+              "sourceCategoryId": "1230172",
+              "bib": 6,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Oliver Fevaag Heger",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 267000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5569696895235855",
+              "sourceParticipantId": "5569696895235855",
+              "sourceCategoryId": "1230160",
+              "bib": 43,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Pia Fevaag Heger",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 264000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5986852201009171",
+              "sourceParticipantId": "5986852201009171",
+              "sourceCategoryId": "1230172",
+              "bib": 19,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Even Wik Heggdalsvik",
+                "club": "Røros IL"
+              },
+              "place": null,
+              "timeMs": 236000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6183189856711101",
+              "sourceParticipantId": "6183189856711101",
+              "sourceCategoryId": "1230160",
+              "bib": 45,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Annie Simonsen Hoff",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 220000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5308670810517651",
+              "sourceParticipantId": "5308670810517651",
+              "sourceCategoryId": "1230155",
+              "bib": 21,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Gustav Ingdal",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 459000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6283166653910463",
+              "sourceParticipantId": "6283166653910463",
+              "sourceCategoryId": "1230172",
+              "bib": 9,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Selmer Stjern Jaren",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 236000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5518831715432439",
+              "sourceParticipantId": "5518831715432439",
+              "sourceCategoryId": "1230168",
+              "bib": 54,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Sia Kim",
+                "club": "Nidelv IL"
+              },
+              "place": null,
+              "timeMs": 464000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:4658635852366913",
+              "sourceParticipantId": "4658635852366913",
+              "sourceCategoryId": "1230162",
+              "bib": 34,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Torstein Klingen Langseth",
+                "club": "Leik, IL"
+              },
+              "place": null,
+              "timeMs": 376000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5721835309931868",
+              "sourceParticipantId": "5721835309931868",
+              "sourceCategoryId": "1230160",
+              "bib": 42,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Henny Liaklev-Musum",
+                "club": "Børsa IL"
+              },
+              "place": null,
+              "timeMs": 366000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:4572235287059110",
+              "sourceParticipantId": "4572235287059110",
+              "sourceCategoryId": "1230155",
+              "bib": 25,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Jon Hove Lo",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": null,
+              "timeMs": 328000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6679212774125790",
+              "sourceParticipantId": "6679212774125790",
+              "sourceCategoryId": "1230172",
+              "bib": 4,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Håkon Fanavoll Løftamo",
+                "club": "Trønder-Lyn IL - Ski"
+              },
+              "place": null,
+              "timeMs": 294000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5447338665673543",
+              "sourceParticipantId": "5447338665673543",
+              "sourceCategoryId": "1230172",
+              "bib": 14,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Sven Andersson Løvnes",
+                "club": "Røros IL"
+              },
+              "place": null,
+              "timeMs": 220000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6659386009023517",
+              "sourceParticipantId": "6659386009023517",
+              "sourceCategoryId": "1230172",
+              "bib": 8,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Petter Tokle Løvset",
+                "club": "Skaun IL"
+              },
+              "place": null,
+              "timeMs": 286000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5006563613779437",
+              "sourceParticipantId": "5006563613779437",
+              "sourceCategoryId": "1230168",
+              "bib": 51,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Lisa Lufall",
+                "club": "Sokna IL"
+              },
+              "place": null,
+              "timeMs": 329000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:4751651069074578",
+              "sourceParticipantId": "4751651069074578",
+              "sourceCategoryId": "1230162",
+              "bib": 37,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Håkon Lykkja",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": null,
+              "timeMs": 438000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6555777119194116",
+              "sourceParticipantId": "6555777119194116",
+              "sourceCategoryId": "1230155",
+              "bib": 28,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Odd Egil Martinsen-Kvaal",
+                "club": "Trønder-Lyn IL - Ski"
+              },
+              "place": null,
+              "timeMs": 335000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:4747396766662308",
+              "sourceParticipantId": "4747396766662308",
+              "sourceCategoryId": "1230155",
+              "bib": 27,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Kasper Mosleth",
+                "club": "Selbu IL"
+              },
+              "place": null,
+              "timeMs": 270000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5729673527147347",
+              "sourceParticipantId": "5729673527147347",
+              "sourceCategoryId": "1230160",
+              "bib": 44,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Jenny Sætre Øyasæter",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 268000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5362502617341243",
+              "sourceParticipantId": "5362502617341243",
+              "sourceCategoryId": "1230162",
+              "bib": 31,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Julian Sætre Øyasæter",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 329000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5743662286492861",
+              "sourceParticipantId": "5743662286492861",
+              "sourceCategoryId": "1230172",
+              "bib": 12,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Esten André Røsten Randen",
+                "club": "Røros IL"
+              },
+              "place": null,
+              "timeMs": 252000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6019686704348674",
+              "sourceParticipantId": "6019686704348674",
+              "sourceCategoryId": "1230172",
+              "bib": 16,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Halvor Rikstad",
+                "club": "Bratsberg IL"
+              },
+              "place": null,
+              "timeMs": 238000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6567905218505119",
+              "sourceParticipantId": "6567905218505119",
+              "sourceCategoryId": "1230162",
+              "bib": 33,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Magnar Rikstad",
+                "club": "Bratsberg IL"
+              },
+              "place": null,
+              "timeMs": 343000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5366040113086186",
+              "sourceParticipantId": "5366040113086186",
+              "sourceCategoryId": "1230172",
+              "bib": 7,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Even Røe",
+                "club": "Sokna IL"
+              },
+              "place": null,
+              "timeMs": 247000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5718451581215443",
+              "sourceParticipantId": "5718451581215443",
+              "sourceCategoryId": "1230168",
+              "bib": 60,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Malin Selbæk Rønning",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 241000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5798839935013493",
+              "sourceParticipantId": "5798839935013493",
+              "sourceCategoryId": "1230150",
+              "bib": 64,
+              "category": "J 8 år",
+              "athlete": {
+                "name": "Alma Røstum",
+                "club": "Byneset IL"
+              },
+              "place": null,
+              "timeMs": 405000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5061510828860002",
+              "sourceParticipantId": "5061510828860002",
+              "sourceCategoryId": "1230150",
+              "bib": 65,
+              "category": "J 8 år",
+              "athlete": {
+                "name": "Serine Løfald Sende",
+                "club": "IL Varden Meråker"
+              },
+              "place": null,
+              "timeMs": 444000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6381241147775900",
+              "sourceParticipantId": "6381241147775900",
+              "sourceCategoryId": "1230172",
+              "bib": 18,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "August Fuglesang Skei",
+                "club": "Sportsklubben Nessegutten"
+              },
+              "place": null,
+              "timeMs": 275000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6452585821780677",
+              "sourceParticipantId": "6452585821780677",
+              "sourceCategoryId": "1230162",
+              "bib": 36,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Arnfinn Hamsund Skjervold",
+                "club": "Byneset IL"
+              },
+              "place": null,
+              "timeMs": 482000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5368514084302041",
+              "sourceParticipantId": "5368514084302041",
+              "sourceCategoryId": "1230172",
+              "bib": 17,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Sondre Ulstad Stokland",
+                "club": "Strindheim IL"
+              },
+              "place": null,
+              "timeMs": 289000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5636555265462904",
+              "sourceParticipantId": "5636555265462904",
+              "sourceCategoryId": "1230160",
+              "bib": 41,
+              "category": "J 10 år",
+              "athlete": {
+                "name": "Mari Solum Svinsås",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": null,
+              "timeMs": 292000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5965186397323767",
+              "sourceParticipantId": "5965186397323767",
+              "sourceCategoryId": "1230162",
+              "bib": 32,
+              "category": "G 8 år",
+              "athlete": {
+                "name": "Trygve Einum Syrstad",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": null,
+              "timeMs": 394000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:4744265358255944",
+              "sourceParticipantId": "4744265358255944",
+              "sourceCategoryId": "1230150",
+              "bib": 63,
+              "category": "J 8 år",
+              "athlete": {
+                "name": "Edda Benum Telebond",
+                "club": "Byåsen IL"
+              },
+              "place": null,
+              "timeMs": 291000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5260845704639882",
+              "sourceParticipantId": "5260845704639882",
+              "sourceCategoryId": "1230172",
+              "bib": 5,
+              "category": "G 10 år",
+              "athlete": {
+                "name": "Vegard Fjærestad Toftaker",
+                "club": "Strindheim IL"
+              },
+              "place": null,
+              "timeMs": 241000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:4711253002909100",
+              "sourceParticipantId": "4711253002909100",
+              "sourceCategoryId": "1230155",
+              "bib": 23,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Even Ulstad",
+                "club": "Strindheim IL"
+              },
+              "place": null,
+              "timeMs": 237000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6019912982412904",
+              "sourceParticipantId": "6019912982412904",
+              "sourceCategoryId": "1230168",
+              "bib": 58,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Lina Ustad",
+                "club": "Orkdal IL"
+              },
+              "place": null,
+              "timeMs": 338000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6262546512742964",
+              "sourceParticipantId": "6262546512742964",
+              "sourceCategoryId": "1230155",
+              "bib": 24,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "John Blokkum Vaula",
+                "club": "Leik, IL"
+              },
+              "place": null,
+              "timeMs": 329000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:6615058593190659",
+              "sourceParticipantId": "6615058593190659",
+              "sourceCategoryId": "1230155",
+              "bib": 26,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Helmer Vestad",
+                "club": "Strindheim IL"
+              },
+              "place": null,
+              "timeMs": 326000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5941161424365752",
+              "sourceParticipantId": "5941161424365752",
+              "sourceCategoryId": "1230155",
+              "bib": 22,
+              "category": "G 9 år",
+              "athlete": {
+                "name": "Størker Einum Wikan",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": null,
+              "timeMs": 222000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328166:5220338330648418",
+              "sourceParticipantId": "5220338330648418",
+              "sourceCategoryId": "1230168",
+              "bib": 57,
+              "category": "J 9 år",
+              "athlete": {
+                "name": "Ingrid Telise Lundberg Bakmark",
+                "club": "Hommelvik IL"
+              },
+              "place": null,
+              "timeMs": null,
+              "status": "unknown"
+            }
+          ]
+        },
+        {
+          "id": "eqtiming:80385:328169",
+          "sourceRaceId": "328169",
+          "sourceUrl": "https://www.eqtiming.com/api/events/80385/races/328169/results/overall",
+          "name": "2 km",
+          "distanceMeters": 2000,
+          "dataStatus": "complete",
+          "notes": [
+            "Alle 57 resultatlinjene fra kilden er med.",
+            "2 resultatlinje(r) mangler gyldig sluttid."
+          ],
+          "results": [
+            {
+              "id": "eqtiming:80385:328169:6193908247582793",
+              "sourceParticipantId": "6193908247582793",
+              "sourceCategoryId": "1230149",
+              "bib": 76,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Alfred Klingen Langseth",
+                "club": "Leik, IL"
+              },
+              "place": 1,
+              "timeMs": 415000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5547202521134108",
+              "sourceParticipantId": "5547202521134108",
+              "sourceCategoryId": "1230164",
+              "bib": 123,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Frida Elshaug-Tørstad",
+                "club": "Strindheim IL"
+              },
+              "place": 1,
+              "timeMs": 418000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6585954926164375",
+              "sourceParticipantId": "6585954926164375",
+              "sourceCategoryId": "1230149",
+              "bib": 79,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Erling Rikstad Kalstad",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 2,
+              "timeMs": 423000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5846352911819799",
+              "sourceParticipantId": "5846352911819799",
+              "sourceCategoryId": "1230170",
+              "bib": 102,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Endre Skjerve Herstad",
+                "club": "Sportsklubben Nessegutten"
+              },
+              "place": 1,
+              "timeMs": 428000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4788209550927189",
+              "sourceParticipantId": "4788209550927189",
+              "sourceCategoryId": "1230164",
+              "bib": 124,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Ingrid Stokke Selnes",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 2,
+              "timeMs": 429000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4908911357586552",
+              "sourceParticipantId": "4908911357586552",
+              "sourceCategoryId": "1230149",
+              "bib": 86,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Elian Holmvik",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 436000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5550075926898182",
+              "sourceParticipantId": "5550075926898182",
+              "sourceCategoryId": "1230164",
+              "bib": 120,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Thea Marie Røsten Randen",
+                "club": "Røros IL"
+              },
+              "place": 3,
+              "timeMs": 441000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4893851265636796",
+              "sourceParticipantId": "4893851265636796",
+              "sourceCategoryId": "1230149",
+              "bib": 78,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Oliver Fuglesang Skei",
+                "club": "Sportsklubben Nessegutten"
+              },
+              "place": 4,
+              "timeMs": 445000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4528722259203857",
+              "sourceParticipantId": "4528722259203857",
+              "sourceCategoryId": "1230170",
+              "bib": 110,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Emilio Almås",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 455000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5276085137696926",
+              "sourceParticipantId": "5276085137696926",
+              "sourceCategoryId": "1230149",
+              "bib": 85,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Albert Solem",
+                "club": "Utleira IL"
+              },
+              "place": 5,
+              "timeMs": 457000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6667714048976174",
+              "sourceParticipantId": "6667714048976174",
+              "sourceCategoryId": "1230164",
+              "bib": 122,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Torunn Mørch",
+                "club": "Byåsen IL"
+              },
+              "place": 4,
+              "timeMs": 459000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6581067431585751",
+              "sourceParticipantId": "6581067431585751",
+              "sourceCategoryId": "1230149",
+              "bib": 77,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Endre Wik Heggdalsvik",
+                "club": "Røros IL"
+              },
+              "place": 6,
+              "timeMs": 470000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5096825184374044",
+              "sourceParticipantId": "5096825184374044",
+              "sourceCategoryId": "1230164",
+              "bib": 118,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Elsa Bjerrehorn",
+                "club": "Heimdal-Ski"
+              },
+              "place": 5,
+              "timeMs": 470000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4611063457552612",
+              "sourceParticipantId": "4611063457552612",
+              "sourceCategoryId": "1230149",
+              "bib": 87,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Mikkel Skovholt Bonnemaire",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 7,
+              "timeMs": 472000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4896580422938987",
+              "sourceParticipantId": "4896580422938987",
+              "sourceCategoryId": "1230149",
+              "bib": 83,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Isac L. Stock-Jensen",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 473000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5963299816318038",
+              "sourceParticipantId": "5963299816318038",
+              "sourceCategoryId": "1230164",
+              "bib": 117,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Ida Øvstedal Brenna",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 6,
+              "timeMs": 478000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5209579308400589",
+              "sourceParticipantId": "5209579308400589",
+              "sourceCategoryId": "1230164",
+              "bib": 125,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Erle Granviken",
+                "club": "Byåsen IL"
+              },
+              "place": 6,
+              "timeMs": 478000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4878239998163158",
+              "sourceParticipantId": "4878239998163158",
+              "sourceCategoryId": "1230170",
+              "bib": 98,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Daniel Momyr",
+                "club": "Strindheim IL"
+              },
+              "place": 3,
+              "timeMs": 481000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6173613398640132",
+              "sourceParticipantId": "6173613398640132",
+              "sourceCategoryId": "1230154",
+              "bib": 137,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Mathea Løfald Sende",
+                "club": "IL Varden Meråker"
+              },
+              "place": 1,
+              "timeMs": 482000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5526349504077211",
+              "sourceParticipantId": "5526349504077211",
+              "sourceCategoryId": "1230170",
+              "bib": 112,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Karl Magnus Haram",
+                "club": "Strindheim IL"
+              },
+              "place": 4,
+              "timeMs": 485000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6614617511643307",
+              "sourceParticipantId": "6614617511643307",
+              "sourceCategoryId": "1230154",
+              "bib": 131,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Sunniva Ulsund Flaaøien",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 492000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6287050984920587",
+              "sourceParticipantId": "6287050984920587",
+              "sourceCategoryId": "1230149",
+              "bib": 82,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Arnt Hove Lo",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 9,
+              "timeMs": 494000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6298140923847325",
+              "sourceParticipantId": "6298140923847325",
+              "sourceCategoryId": "1230170",
+              "bib": 100,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Adrian Klingen Skalmeraas",
+                "club": "Fjellørnen IL"
+              },
+              "place": 5,
+              "timeMs": 494000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6514693763047545",
+              "sourceParticipantId": "6514693763047545",
+              "sourceCategoryId": "1230154",
+              "bib": 134,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Signe Grøtheim Horghagen",
+                "club": "Melhus IL"
+              },
+              "place": 3,
+              "timeMs": 497000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5695310170181658",
+              "sourceParticipantId": "5695310170181658",
+              "sourceCategoryId": "1230154",
+              "bib": 138,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Vilja Grøtheim Horghagen",
+                "club": "Melhus IL"
+              },
+              "place": 4,
+              "timeMs": 499000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4579905964995519",
+              "sourceParticipantId": "4579905964995519",
+              "sourceCategoryId": "1230149",
+              "bib": 81,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Nils Lykkja",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 10,
+              "timeMs": 506000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5406220601577727",
+              "sourceParticipantId": "5406220601577727",
+              "sourceCategoryId": "1230154",
+              "bib": 135,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Oda Bjørgen",
+                "club": "Melhus IL"
+              },
+              "place": 5,
+              "timeMs": 510000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5789838136257637",
+              "sourceParticipantId": "5789838136257637",
+              "sourceCategoryId": "1230149",
+              "bib": 88,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Hans Peter Brøndbo Haugan",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 11,
+              "timeMs": 512000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6471115849418581",
+              "sourceParticipantId": "6471115849418581",
+              "sourceCategoryId": "1230170",
+              "bib": 92,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Sverre Guldbækhei Kjesbu",
+                "club": "Byåsen IL"
+              },
+              "place": 6,
+              "timeMs": 515000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5354693056603364",
+              "sourceParticipantId": "5354693056603364",
+              "sourceCategoryId": "1230154",
+              "bib": 132,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Sigrid Brobakk",
+                "club": "Sokna IL"
+              },
+              "place": 6,
+              "timeMs": 515000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6695422103515878",
+              "sourceParticipantId": "6695422103515878",
+              "sourceCategoryId": "1230149",
+              "bib": 80,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Henrik Dretvik Sandbakk",
+                "club": "Bratsberg IL"
+              },
+              "place": 12,
+              "timeMs": 521000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5554471755610150",
+              "sourceParticipantId": "5554471755610150",
+              "sourceCategoryId": "1230170",
+              "bib": 111,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Aksel Berg-Frigård",
+                "club": "Bratsberg IL"
+              },
+              "place": 7,
+              "timeMs": 521000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5197222737640816",
+              "sourceParticipantId": "5197222737640816",
+              "sourceCategoryId": "1230154",
+              "bib": 129,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Marie Standal",
+                "club": "Lånke IL"
+              },
+              "place": 7,
+              "timeMs": 525000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5634571437791581",
+              "sourceParticipantId": "5634571437791581",
+              "sourceCategoryId": "1230164",
+              "bib": 121,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Pernille Fevaag Heger",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 525000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6423354501156002",
+              "sourceParticipantId": "6423354501156002",
+              "sourceCategoryId": "1230170",
+              "bib": 106,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Filip Vestad",
+                "club": "Strindheim IL"
+              },
+              "place": 8,
+              "timeMs": 527000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5720337293601970",
+              "sourceParticipantId": "5720337293601970",
+              "sourceCategoryId": "1230164",
+              "bib": 116,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Gunhild Solum Antonsen",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 9,
+              "timeMs": 529000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5384804154823426",
+              "sourceParticipantId": "5384804154823426",
+              "sourceCategoryId": "1230170",
+              "bib": 103,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Ola Sørløkk",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 9,
+              "timeMs": 539000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4738363725067411",
+              "sourceParticipantId": "4738363725067411",
+              "sourceCategoryId": "1230149",
+              "bib": 75,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Eilev Saltbones Leiren",
+                "club": "Melhus IL"
+              },
+              "place": 13,
+              "timeMs": 546000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6445714576983359",
+              "sourceParticipantId": "6445714576983359",
+              "sourceCategoryId": "1230154",
+              "bib": 133,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Elin Heksem-Langseth",
+                "club": "Røros IL"
+              },
+              "place": 8,
+              "timeMs": 550000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4742853449836694",
+              "sourceParticipantId": "4742853449836694",
+              "sourceCategoryId": "1230170",
+              "bib": 105,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Petter Pleym-Karlsaunet",
+                "club": "Bratsberg IL"
+              },
+              "place": 10,
+              "timeMs": 550000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4694547674259345",
+              "sourceParticipantId": "4694547674259345",
+              "sourceCategoryId": "1230170",
+              "bib": 97,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Iver Skjerve",
+                "club": "Hommelvik IL"
+              },
+              "place": 11,
+              "timeMs": 553000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5666652094876981",
+              "sourceParticipantId": "5666652094876981",
+              "sourceCategoryId": "1230170",
+              "bib": 109,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Tølløv Einum Wikan",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 12,
+              "timeMs": 560000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5578134091080250",
+              "sourceParticipantId": "5578134091080250",
+              "sourceCategoryId": "1230164",
+              "bib": 126,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Mari Lufall",
+                "club": "Sokna IL"
+              },
+              "place": 10,
+              "timeMs": 563000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5820557706343941",
+              "sourceParticipantId": "5820557706343941",
+              "sourceCategoryId": "1230170",
+              "bib": 93,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Peder Snøfugl",
+                "club": "Byåsen IL"
+              },
+              "place": 13,
+              "timeMs": 580000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5238376822442058",
+              "sourceParticipantId": "5238376822442058",
+              "sourceCategoryId": "1230170",
+              "bib": 95,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Jo Haugen",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 14,
+              "timeMs": 585000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6731046264616892",
+              "sourceParticipantId": "6731046264616892",
+              "sourceCategoryId": "1230170",
+              "bib": 94,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Sigurd Avdal Falch",
+                "club": "Utleira IL"
+              },
+              "place": 15,
+              "timeMs": 594000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5806842178081498",
+              "sourceParticipantId": "5806842178081498",
+              "sourceCategoryId": "1230170",
+              "bib": 96,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Aiden Maksim Svendsen",
+                "club": "Skogn IL"
+              },
+              "place": 16,
+              "timeMs": 606000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:4633246356588880",
+              "sourceParticipantId": "4633246356588880",
+              "sourceCategoryId": "1230154",
+              "bib": 130,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Carina Berg Lo",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 9,
+              "timeMs": 609000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5077703986764331",
+              "sourceParticipantId": "5077703986764331",
+              "sourceCategoryId": "1230170",
+              "bib": 101,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Marius Røstum",
+                "club": "Byneset IL"
+              },
+              "place": 17,
+              "timeMs": 622000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6704514637331952",
+              "sourceParticipantId": "6704514637331952",
+              "sourceCategoryId": "1230170",
+              "bib": 107,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Jørgen Langseth Iversen",
+                "club": "Strindheim IL"
+              },
+              "place": 18,
+              "timeMs": 627000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5698218250892142",
+              "sourceParticipantId": "5698218250892142",
+              "sourceCategoryId": "1230164",
+              "bib": 115,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Ida Johanne Hamsund Skjervold",
+                "club": "Byneset IL"
+              },
+              "place": 11,
+              "timeMs": 632000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6322468845775283",
+              "sourceParticipantId": "6322468845775283",
+              "sourceCategoryId": "1230170",
+              "bib": 99,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Sebastian Rosø Johansson",
+                "club": "Nidelv IL"
+              },
+              "place": 19,
+              "timeMs": 661000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:5276215426589919",
+              "sourceParticipantId": "5276215426589919",
+              "sourceCategoryId": "1230170",
+              "bib": 104,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Varg Øie Thoresen",
+                "club": "Skaun IL"
+              },
+              "place": 20,
+              "timeMs": 664000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6004296415682925",
+              "sourceParticipantId": "6004296415682925",
+              "sourceCategoryId": "1230149",
+              "bib": 84,
+              "category": "G 12 år",
+              "athlete": {
+                "name": "Simon Blokkum Mardal",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 14,
+              "timeMs": 718000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6492445934808074",
+              "sourceParticipantId": "6492445934808074",
+              "sourceCategoryId": "1230154",
+              "bib": 136,
+              "category": "J 11 år",
+              "athlete": {
+                "name": "Hedda Eidnes",
+                "club": "Strindheim IL"
+              },
+              "place": 10,
+              "timeMs": 751000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328169:6703686225700584",
+              "sourceParticipantId": "6703686225700584",
+              "sourceCategoryId": "1230170",
+              "bib": 108,
+              "category": "G 11 år",
+              "athlete": {
+                "name": "Heine Kammen-Lier",
+                "club": "Byåsen IL"
+              },
+              "place": 21,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328169:5011771007840232",
+              "sourceParticipantId": "5011771007840232",
+              "sourceCategoryId": "1230164",
+              "bib": 119,
+              "category": "J 12 år",
+              "athlete": {
+                "name": "Astrid Loe",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 12,
+              "timeMs": null,
+              "status": "unknown"
+            }
+          ]
+        },
+        {
+          "id": "eqtiming:80385:328167",
+          "sourceRaceId": "328167",
+          "sourceUrl": "https://www.eqtiming.com/api/events/80385/races/328167/results/overall",
+          "name": "3 km",
+          "distanceMeters": 3000,
+          "dataStatus": "complete",
+          "notes": [
+            "Alle 59 resultatlinjene fra kilden er med.",
+            "5 resultatlinje(r) mangler gyldig sluttid."
+          ],
+          "results": [
+            {
+              "id": "eqtiming:80385:328167:5804781471487153",
+              "sourceParticipantId": "5804781471487153",
+              "sourceCategoryId": "1230174",
+              "bib": 208,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Elias Rygg",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 1,
+              "timeMs": 577000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5528215230136850",
+              "sourceParticipantId": "5528215230136850",
+              "sourceCategoryId": "1230174",
+              "bib": 212,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Nilas Holmvik",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 590000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6072722672021248",
+              "sourceParticipantId": "6072722672021248",
+              "sourceCategoryId": "1230174",
+              "bib": 223,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Sondre Brobakk",
+                "club": "Sokna IL"
+              },
+              "place": 3,
+              "timeMs": 593000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5251872691061394",
+              "sourceParticipantId": "5251872691061394",
+              "sourceCategoryId": "1230174",
+              "bib": 207,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Emil Bjørgen",
+                "club": "Melhus IL"
+              },
+              "place": 4,
+              "timeMs": 603000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5268666188114757",
+              "sourceParticipantId": "5268666188114757",
+              "sourceCategoryId": "1230174",
+              "bib": 205,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Martin Selbæk Rønning",
+                "club": "Byåsen IL"
+              },
+              "place": 5,
+              "timeMs": 608000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5102470175698135",
+              "sourceParticipantId": "5102470175698135",
+              "sourceCategoryId": "1230173",
+              "bib": 240,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Sverre Nordgård Leiren",
+                "club": "Byåsen IL"
+              },
+              "place": 1,
+              "timeMs": 611000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6328193275129469",
+              "sourceParticipantId": "6328193275129469",
+              "sourceCategoryId": "1230174",
+              "bib": 222,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Martin Bergsli Rogstad",
+                "club": "Kjelsås IL"
+              },
+              "place": 6,
+              "timeMs": 619000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5771708349339435",
+              "sourceParticipantId": "5771708349339435",
+              "sourceCategoryId": "1230174",
+              "bib": 218,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Elias Stjern Jaren",
+                "club": "Byåsen IL"
+              },
+              "place": 6,
+              "timeMs": 619000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5192769284088158",
+              "sourceParticipantId": "5192769284088158",
+              "sourceCategoryId": "1230173",
+              "bib": 234,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Edvart Gellein",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 625000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6425641354522227",
+              "sourceParticipantId": "6425641354522227",
+              "sourceCategoryId": "1230174",
+              "bib": 224,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Vetle Hennum Aunøien",
+                "club": "Utleira IL"
+              },
+              "place": 8,
+              "timeMs": 630000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6645389961937936",
+              "sourceParticipantId": "6645389961937936",
+              "sourceCategoryId": "1230156",
+              "bib": 250,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Maria Rendall Tørres",
+                "club": "Røros IL"
+              },
+              "place": 1,
+              "timeMs": 642000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5103731592181781",
+              "sourceParticipantId": "5103731592181781",
+              "sourceCategoryId": "1230174",
+              "bib": 219,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Håkon Emanuelsen",
+                "club": "Byåsen IL"
+              },
+              "place": 9,
+              "timeMs": 663000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5384304646246937",
+              "sourceParticipantId": "5384304646246937",
+              "sourceCategoryId": "1230156",
+              "bib": 249,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Edith Skovholt Bonnemaire",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 2,
+              "timeMs": 670000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5527782946484453",
+              "sourceParticipantId": "5527782946484453",
+              "sourceCategoryId": "1230173",
+              "bib": 239,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Jakob Stenseth",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 672000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4649361526671493",
+              "sourceParticipantId": "4649361526671493",
+              "sourceCategoryId": "1230174",
+              "bib": 214,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Oliver Mosleth",
+                "club": "Selbu IL"
+              },
+              "place": 10,
+              "timeMs": 673000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4900573867539763",
+              "sourceParticipantId": "4900573867539763",
+              "sourceCategoryId": "1230156",
+              "bib": 245,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Eira Ulstad",
+                "club": "Strindheim IL"
+              },
+              "place": 3,
+              "timeMs": 675000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6438484203149127",
+              "sourceParticipantId": "6438484203149127",
+              "sourceCategoryId": "1230174",
+              "bib": 211,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Johan Skjerve",
+                "club": "Hommelvik IL"
+              },
+              "place": 11,
+              "timeMs": 675000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4631283447929063",
+              "sourceParticipantId": "4631283447929063",
+              "sourceCategoryId": "1230174",
+              "bib": 206,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "William Solem",
+                "club": "Utleira IL"
+              },
+              "place": 12,
+              "timeMs": 676000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5760970990579926",
+              "sourceParticipantId": "5760970990579926",
+              "sourceCategoryId": "1230158",
+              "bib": 262,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Eline Fjærestad Toftaker",
+                "club": "Strindheim IL"
+              },
+              "place": 1,
+              "timeMs": 676000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4722030073762705",
+              "sourceParticipantId": "4722030073762705",
+              "sourceCategoryId": "1230156",
+              "bib": 246,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Freya Mira Svendsen",
+                "club": "Nidelv IL"
+              },
+              "place": 4,
+              "timeMs": 688000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6697532715780031",
+              "sourceParticipantId": "6697532715780031",
+              "sourceCategoryId": "1230156",
+              "bib": 244,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Anna Heksem-Langseth",
+                "club": "Røros IL"
+              },
+              "place": 5,
+              "timeMs": 692000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4684177967822757",
+              "sourceParticipantId": "4684177967822757",
+              "sourceCategoryId": "1230173",
+              "bib": 228,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Jonas Røstum",
+                "club": "Byneset IL"
+              },
+              "place": 4,
+              "timeMs": 697000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4948525977269417",
+              "sourceParticipantId": "4948525977269417",
+              "sourceCategoryId": "1230174",
+              "bib": 215,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Hallgrim Einum Syrstad",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 13,
+              "timeMs": 706000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4791901319737016",
+              "sourceParticipantId": "4791901319737016",
+              "sourceCategoryId": "1230173",
+              "bib": 230,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Christoffer Estenstad Fenstad",
+                "club": "Melhus IL"
+              },
+              "place": 5,
+              "timeMs": 716000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6748643434886989",
+              "sourceParticipantId": "6748643434886989",
+              "sourceCategoryId": "1230156",
+              "bib": 248,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Milla Jensås Åsvoll",
+                "club": "Støren Sportsklubb"
+              },
+              "place": 6,
+              "timeMs": 717000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5172230432076696",
+              "sourceParticipantId": "5172230432076696",
+              "sourceCategoryId": "1230158",
+              "bib": 257,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Signe Nilsen Bardal",
+                "club": "Melhus IL"
+              },
+              "place": 2,
+              "timeMs": 726000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6596531164237932",
+              "sourceParticipantId": "6596531164237932",
+              "sourceCategoryId": "1230156",
+              "bib": 247,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Synnøve Guldbækhei Kjesbu",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 727000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5698539412189427",
+              "sourceParticipantId": "5698539412189427",
+              "sourceCategoryId": "1230158",
+              "bib": 265,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Julie Lande",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 733000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5191715277352332",
+              "sourceParticipantId": "5191715277352332",
+              "sourceCategoryId": "1230174",
+              "bib": 217,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Martin Garberg Husby",
+                "club": "Orkdal IL"
+              },
+              "place": 14,
+              "timeMs": 734000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6421343385195165",
+              "sourceParticipantId": "6421343385195165",
+              "sourceCategoryId": "1230174",
+              "bib": 210,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Simen Balstad",
+                "club": "Selbu IL"
+              },
+              "place": 15,
+              "timeMs": 735000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5831064240017107",
+              "sourceParticipantId": "5831064240017107",
+              "sourceCategoryId": "1230174",
+              "bib": 220,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Matheo Olsen Røe",
+                "club": "Tiller IL"
+              },
+              "place": 15,
+              "timeMs": 735000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5748802745658357",
+              "sourceParticipantId": "5748802745658357",
+              "sourceCategoryId": "1230158",
+              "bib": 256,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Mattea Lundberg Bakmark",
+                "club": "Hommelvik IL"
+              },
+              "place": 4,
+              "timeMs": 744000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5902743273349728",
+              "sourceParticipantId": "5902743273349728",
+              "sourceCategoryId": "1230173",
+              "bib": 235,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Oddne Aunehaugen",
+                "club": "Selbu IL"
+              },
+              "place": 6,
+              "timeMs": 744000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5901825071822103",
+              "sourceParticipantId": "5901825071822103",
+              "sourceCategoryId": "1230174",
+              "bib": 221,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Isac Kjærsgaard Persen",
+                "club": "Byåsen IL"
+              },
+              "place": 17,
+              "timeMs": 746000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4504454396355126",
+              "sourceParticipantId": "4504454396355126",
+              "sourceCategoryId": "1230174",
+              "bib": 204,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Erlend Saltbones Leiren",
+                "club": "Melhus IL"
+              },
+              "place": 18,
+              "timeMs": 773000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4530259982903296",
+              "sourceParticipantId": "4530259982903296",
+              "sourceCategoryId": "1230158",
+              "bib": 269,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Hedda Ulstad Stokland",
+                "club": "Strindheim IL"
+              },
+              "place": 5,
+              "timeMs": 780000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6277395391597023",
+              "sourceParticipantId": "6277395391597023",
+              "sourceCategoryId": "1230158",
+              "bib": 260,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Birka Neese-Følstad",
+                "club": "Byåsen IL"
+              },
+              "place": 6,
+              "timeMs": 794000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6080377828886382",
+              "sourceParticipantId": "6080377828886382",
+              "sourceCategoryId": "1230158",
+              "bib": 261,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Sara Melum",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 802000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4737504772184513",
+              "sourceParticipantId": "4737504772184513",
+              "sourceCategoryId": "1230173",
+              "bib": 229,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Erlend Broholm Herskedal",
+                "club": "Orkdal IL"
+              },
+              "place": 7,
+              "timeMs": 816000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5294080663052293",
+              "sourceParticipantId": "5294080663052293",
+              "sourceCategoryId": "1230174",
+              "bib": 213,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Martin Åsegg Nikolaisen",
+                "club": "Melhus IL"
+              },
+              "place": 19,
+              "timeMs": 822000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6028843048505725",
+              "sourceParticipantId": "6028843048505725",
+              "sourceCategoryId": "1230158",
+              "bib": 267,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Lovisa Andersson Løvnes",
+                "club": "Røros IL"
+              },
+              "place": 8,
+              "timeMs": 828000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4777746061214037",
+              "sourceParticipantId": "4777746061214037",
+              "sourceCategoryId": "1230156",
+              "bib": 252,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Emmy Sofie Nissen Bache-Wiig Bjørnsen",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 834000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4710135724000610",
+              "sourceParticipantId": "4710135724000610",
+              "sourceCategoryId": "1230158",
+              "bib": 255,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Ylva Granviken",
+                "club": "Byåsen IL"
+              },
+              "place": 9,
+              "timeMs": 841000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5774275003741351",
+              "sourceParticipantId": "5774275003741351",
+              "sourceCategoryId": "1230173",
+              "bib": 238,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Sander Bruvoll Martinsen",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 843000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4880675150768299",
+              "sourceParticipantId": "4880675150768299",
+              "sourceCategoryId": "1230158",
+              "bib": 268,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Julie Løberg Aske",
+                "club": "Malvik IL"
+              },
+              "place": 10,
+              "timeMs": 854000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4731906461338219",
+              "sourceParticipantId": "4731906461338219",
+              "sourceCategoryId": "1230156",
+              "bib": 243,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Ida Blekken",
+                "club": "Byåsen IL"
+              },
+              "place": 9,
+              "timeMs": 873000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6253353568673834",
+              "sourceParticipantId": "6253353568673834",
+              "sourceCategoryId": "1230173",
+              "bib": 232,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Aron Blokkum Mardal",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 9,
+              "timeMs": 880000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4609652450364724",
+              "sourceParticipantId": "4609652450364724",
+              "sourceCategoryId": "1230174",
+              "bib": 216,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Jonas Kulset",
+                "club": "Selbu IL"
+              },
+              "place": 20,
+              "timeMs": 886000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4968668912546172",
+              "sourceParticipantId": "4968668912546172",
+              "sourceCategoryId": "1230158",
+              "bib": 263,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Andrea Brattbakk Lyngen",
+                "club": "Malvik IL"
+              },
+              "place": 11,
+              "timeMs": 903000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5046574711230351",
+              "sourceParticipantId": "5046574711230351",
+              "sourceCategoryId": "1230158",
+              "bib": 266,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Ida Selvnes",
+                "club": "Orkdal IL"
+              },
+              "place": 12,
+              "timeMs": 918000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:4851693090616931",
+              "sourceParticipantId": "4851693090616931",
+              "sourceCategoryId": "1230173",
+              "bib": 236,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Isak Samuel Salvesen",
+                "club": "Tiller IL"
+              },
+              "place": 10,
+              "timeMs": 960000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6490729849932570",
+              "sourceParticipantId": "6490729849932570",
+              "sourceCategoryId": "1230158",
+              "bib": 259,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Frida Langseth Iversen",
+                "club": "Strindheim IL"
+              },
+              "place": 13,
+              "timeMs": 976000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5754121043445909",
+              "sourceParticipantId": "5754121043445909",
+              "sourceCategoryId": "1230158",
+              "bib": 258,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Maren Avdal Falch",
+                "club": "Utleira IL"
+              },
+              "place": 14,
+              "timeMs": 1000000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:6226100369112755",
+              "sourceParticipantId": "6226100369112755",
+              "sourceCategoryId": "1230158",
+              "bib": 264,
+              "category": "J 13 år",
+              "athlete": {
+                "name": "Lydia Engen Bjørkum",
+                "club": "Strindheim IL"
+              },
+              "place": 15,
+              "timeMs": 1196000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328167:5619360549834248",
+              "sourceParticipantId": "5619360549834248",
+              "sourceCategoryId": "1230173",
+              "bib": 233,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Håkon Fossum",
+                "club": "Hommelvik IL"
+              },
+              "place": 11,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328167:6713053349500890",
+              "sourceParticipantId": "6713053349500890",
+              "sourceCategoryId": "1230174",
+              "bib": 209,
+              "category": "G 14 år",
+              "athlete": {
+                "name": "Iver Meistad Grandetrø",
+                "club": "Skaun IL"
+              },
+              "place": 21,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328167:4910250187989045",
+              "sourceParticipantId": "4910250187989045",
+              "sourceCategoryId": "1230173",
+              "bib": 237,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Olav Vea Monseth",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 12,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328167:5022428585288368",
+              "sourceParticipantId": "5022428585288368",
+              "sourceCategoryId": "1230156",
+              "bib": 251,
+              "category": "J 14 år",
+              "athlete": {
+                "name": "Embla Neese-Følstad",
+                "club": "Byåsen IL"
+              },
+              "place": 10,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328167:6650199816874412",
+              "sourceParticipantId": "6650199816874412",
+              "sourceCategoryId": "1230173",
+              "bib": 231,
+              "category": "G 13 år",
+              "athlete": {
+                "name": "Isak Strand",
+                "club": "Byneset IL"
+              },
+              "place": 13,
+              "timeMs": null,
+              "status": "unknown"
+            }
+          ]
+        },
+        {
+          "id": "eqtiming:80385:328168",
+          "sourceRaceId": "328168",
+          "sourceUrl": "https://www.eqtiming.com/api/events/80385/races/328168/results/overall",
+          "name": "5 km",
+          "distanceMeters": 5000,
+          "dataStatus": "complete",
+          "notes": [
+            "Alle 90 resultatlinjene fra kilden er med.",
+            "21 resultatlinje(r) mangler gyldig sluttid."
+          ],
+          "results": [
+            {
+              "id": "eqtiming:80385:328168:5655281311089091",
+              "sourceParticipantId": "5655281311089091",
+              "sourceCategoryId": "1230167",
+              "bib": 380,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Mali Eidnes Bakken",
+                "club": "Rindal IL / Team Elon Midt-Norge"
+              },
+              "place": 1,
+              "timeMs": 863000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4969093039099733",
+              "sourceParticipantId": "4969093039099733",
+              "sourceCategoryId": "1230163",
+              "bib": 293,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Oliver Sandrød Estil",
+                "club": "Byåsen IL"
+              },
+              "place": 1,
+              "timeMs": 888000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6261984256366518",
+              "sourceParticipantId": "6261984256366518",
+              "sourceCategoryId": "1230167",
+              "bib": 385,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Guro BOSTAD",
+                "club": "Strindheim IL / Team Elon Midt-Norge"
+              },
+              "place": 2,
+              "timeMs": 903000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6077971842995468",
+              "sourceParticipantId": "6077971842995468",
+              "sourceCategoryId": "1230167",
+              "bib": 383,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Berit MOGSTAD",
+                "club": "Strindheim IL"
+              },
+              "place": 3,
+              "timeMs": 906000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5607503338507191",
+              "sourceParticipantId": "5607503338507191",
+              "sourceCategoryId": "1230163",
+              "bib": 288,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Sander Krogstad Krangnes",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 915000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5953220481213576",
+              "sourceParticipantId": "5953220481213576",
+              "sourceCategoryId": "1230151",
+              "bib": 377,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Jenny Farbu",
+                "club": "Inderøy IL"
+              },
+              "place": 1,
+              "timeMs": 941000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5237871159503301",
+              "sourceParticipantId": "5237871159503301",
+              "sourceCategoryId": "1230163",
+              "bib": 289,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Philip Bach",
+                "club": "Inderøy IL"
+              },
+              "place": 3,
+              "timeMs": 945000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6206132496143130",
+              "sourceParticipantId": "6206132496143130",
+              "sourceCategoryId": "1230153",
+              "bib": 304,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Odin Grøtheim Horghagen",
+                "club": "Melhus IL"
+              },
+              "place": 1,
+              "timeMs": 948000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5219630925293090",
+              "sourceParticipantId": "5219630925293090",
+              "sourceCategoryId": "1230165",
+              "bib": 350,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Signe Marie Skrødal",
+                "club": "Strindheim IL"
+              },
+              "place": 1,
+              "timeMs": 951000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6091563864258081",
+              "sourceParticipantId": "6091563864258081",
+              "sourceCategoryId": "1230167",
+              "bib": 386,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Amanda Kvernmo Lynum",
+                "club": "Orkdal IL"
+              },
+              "place": 4,
+              "timeMs": 956000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4657163044383950",
+              "sourceParticipantId": "4657163044383950",
+              "sourceCategoryId": "1230163",
+              "bib": 282,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Ellev Vang Odden",
+                "club": "Tynset IF"
+              },
+              "place": 4,
+              "timeMs": 967000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4946670186663347",
+              "sourceParticipantId": "4946670186663347",
+              "sourceCategoryId": "1230167",
+              "bib": 381,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Kristin MOEN",
+                "club": "Byåsen IL"
+              },
+              "place": 5,
+              "timeMs": 967000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6667724458716635",
+              "sourceParticipantId": "6667724458716635",
+              "sourceCategoryId": "1230163",
+              "bib": 291,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Eirik Martin Svendsen",
+                "club": "Nidelv IL"
+              },
+              "place": 5,
+              "timeMs": 971000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6094114650085342",
+              "sourceParticipantId": "6094114650085342",
+              "sourceCategoryId": "1230153",
+              "bib": 312,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Nicolai Momyr",
+                "club": "Strindheim IL"
+              },
+              "place": 2,
+              "timeMs": 979000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5285320764180336",
+              "sourceParticipantId": "5285320764180336",
+              "sourceCategoryId": "1230165",
+              "bib": 353,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Ingrid Brathole Hindberg",
+                "club": "Strindheim IL"
+              },
+              "place": 2,
+              "timeMs": 981000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6226611399630588",
+              "sourceParticipantId": "6226611399630588",
+              "sourceCategoryId": "1230163",
+              "bib": 296,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Sigurd Aurel Solvang",
+                "club": "Tynset IF"
+              },
+              "place": 6,
+              "timeMs": 984000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6416062499476026",
+              "sourceParticipantId": "6416062499476026",
+              "sourceCategoryId": "1230163",
+              "bib": 295,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Aksel Gurendal Skogstad",
+                "club": "Melhus IL"
+              },
+              "place": 7,
+              "timeMs": 986000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5258700074099830",
+              "sourceParticipantId": "5258700074099830",
+              "sourceCategoryId": "1230163",
+              "bib": 294,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Imre Bruvoll Martinsen",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 993000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6456653903025479",
+              "sourceParticipantId": "6456653903025479",
+              "sourceCategoryId": "1230151",
+              "bib": 372,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Vilma Elshaug-Tørstad",
+                "club": "Strindheim IL"
+              },
+              "place": 2,
+              "timeMs": 995000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6275648597073171",
+              "sourceParticipantId": "6275648597073171",
+              "sourceCategoryId": "1230153",
+              "bib": 313,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Ola Strand Brevik",
+                "club": "Børsa IL"
+              },
+              "place": 3,
+              "timeMs": 997000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4516745059160091",
+              "sourceParticipantId": "4516745059160091",
+              "sourceCategoryId": "1230163",
+              "bib": 285,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Thomas Wangberg Lund",
+                "club": "Lånke IL"
+              },
+              "place": 9,
+              "timeMs": 998000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6105980798909920",
+              "sourceParticipantId": "6105980798909920",
+              "sourceCategoryId": "1230151",
+              "bib": 375,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Hedda Gyllan Romulslie",
+                "club": "Malvik IL"
+              },
+              "place": 3,
+              "timeMs": 1003000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5085322930720925",
+              "sourceParticipantId": "5085322930720925",
+              "sourceCategoryId": "1230152",
+              "bib": 364,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Frida Wangberg Lund",
+                "club": "Lånke IL / MVS"
+              },
+              "place": 1,
+              "timeMs": 1006000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4846210687825408",
+              "sourceParticipantId": "4846210687825408",
+              "sourceCategoryId": "1230153",
+              "bib": 305,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Johannes Lyngsaunet Værdal",
+                "club": "Inderøy IL"
+              },
+              "place": 4,
+              "timeMs": 1007000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4832017426656041",
+              "sourceParticipantId": "4832017426656041",
+              "sourceCategoryId": "1230153",
+              "bib": 309,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Fredrik Loe",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 4,
+              "timeMs": 1007000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6315662453075745",
+              "sourceParticipantId": "6315662453075745",
+              "sourceCategoryId": "1230163",
+              "bib": 280,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Herman Lund Gjerde",
+                "club": "Byåsen IL"
+              },
+              "place": 10,
+              "timeMs": 1010000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4655720965850509",
+              "sourceParticipantId": "4655720965850509",
+              "sourceCategoryId": "1230165",
+              "bib": 351,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Silja Holmvik",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 1010000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4658729321409971",
+              "sourceParticipantId": "4658729321409971",
+              "sourceCategoryId": "1230151",
+              "bib": 376,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Malin Skogstad",
+                "club": "Leik, IL"
+              },
+              "place": 4,
+              "timeMs": 1011000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5874397646869730",
+              "sourceParticipantId": "5874397646869730",
+              "sourceCategoryId": "1230161",
+              "bib": 341,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Oda Randli Elden",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 1,
+              "timeMs": 1012000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5674654967388210",
+              "sourceParticipantId": "5674654967388210",
+              "sourceCategoryId": "1230167",
+              "bib": 384,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Mari Vang",
+                "club": "Tynset IF"
+              },
+              "place": 6,
+              "timeMs": 1014000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6578698607265643",
+              "sourceParticipantId": "6578698607265643",
+              "sourceCategoryId": "1230165",
+              "bib": 356,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Signe Farbu",
+                "club": "Inderøy IL"
+              },
+              "place": 4,
+              "timeMs": 1014000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6731713557603525",
+              "sourceParticipantId": "6731713557603525",
+              "sourceCategoryId": "1230152",
+              "bib": 361,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Marie Furuhaug",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 1018000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6210685105657221",
+              "sourceParticipantId": "6210685105657221",
+              "sourceCategoryId": "1230153",
+              "bib": 314,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Marius Larsen-Garberg",
+                "club": "Malvik IL"
+              },
+              "place": 6,
+              "timeMs": 1027000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6729968600934946",
+              "sourceParticipantId": "6729968600934946",
+              "sourceCategoryId": "1230165",
+              "bib": 349,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Maiken Fossum Johansen",
+                "club": "Byåsen IL"
+              },
+              "place": 5,
+              "timeMs": 1029000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6078313000174136",
+              "sourceParticipantId": "6078313000174136",
+              "sourceCategoryId": "1230153",
+              "bib": 308,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Theo Hjulstad Lønnum",
+                "club": "Utleira IL"
+              },
+              "place": 7,
+              "timeMs": 1031000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6682625636569131",
+              "sourceParticipantId": "6682625636569131",
+              "sourceCategoryId": "1230152",
+              "bib": 362,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Vilde Nordgård Leiren",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 1031000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4526958368093042",
+              "sourceParticipantId": "4526958368093042",
+              "sourceCategoryId": "1230151",
+              "bib": 373,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Vilma Rathe Hauge",
+                "club": "Byåsen IL"
+              },
+              "place": 5,
+              "timeMs": 1031000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5096158007290173",
+              "sourceParticipantId": "5096158007290173",
+              "sourceCategoryId": "1230167",
+              "bib": 382,
+              "category": "Kvinner senior",
+              "athlete": {
+                "name": "Hanne Sæther Garberg",
+                "club": "Orkdal IL"
+              },
+              "place": 7,
+              "timeMs": 1033000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5379225870275877",
+              "sourceParticipantId": "5379225870275877",
+              "sourceCategoryId": "1230161",
+              "bib": 343,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Anna Bakke Madsen",
+                "club": "Molde og Omegn IF"
+              },
+              "place": 2,
+              "timeMs": 1039000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6387923759629733",
+              "sourceParticipantId": "6387923759629733",
+              "sourceCategoryId": "1230163",
+              "bib": 292,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Iver Ulstad",
+                "club": "Strindheim IL"
+              },
+              "place": 11,
+              "timeMs": 1040000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4698643723259626",
+              "sourceParticipantId": "4698643723259626",
+              "sourceCategoryId": "1230169",
+              "bib": 323,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Victoria Holsing Kottum",
+                "club": "Byåsen IL"
+              },
+              "place": 1,
+              "timeMs": 1047000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5938500396987383",
+              "sourceParticipantId": "5938500396987383",
+              "sourceCategoryId": "1230169",
+              "bib": 327,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Olea Nissen Bache-Wiig Bjørnsen",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 1053000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5755655136792600",
+              "sourceParticipantId": "5755655136792600",
+              "sourceCategoryId": "1230161",
+              "bib": 342,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Ellinor Haram",
+                "club": "Strindheim IL"
+              },
+              "place": 3,
+              "timeMs": 1059000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4956423927675303",
+              "sourceParticipantId": "4956423927675303",
+              "sourceCategoryId": "1230163",
+              "bib": 281,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Jonathan Stjernen",
+                "club": "Byåsen IL"
+              },
+              "place": 12,
+              "timeMs": 1070000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4999773656625492",
+              "sourceParticipantId": "4999773656625492",
+              "sourceCategoryId": "1230152",
+              "bib": 367,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Erle Heksem Kjellås",
+                "club": "Buvik IL"
+              },
+              "place": 4,
+              "timeMs": 1070000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4981781112199196",
+              "sourceParticipantId": "4981781112199196",
+              "sourceCategoryId": "1230153",
+              "bib": 301,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Joen Røe",
+                "club": "Sokna IL"
+              },
+              "place": 8,
+              "timeMs": 1073000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6274771040817859",
+              "sourceParticipantId": "6274771040817859",
+              "sourceCategoryId": "1230163",
+              "bib": 290,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Noah Blokkum Mardal",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 13,
+              "timeMs": 1073000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5249774545157941",
+              "sourceParticipantId": "5249774545157941",
+              "sourceCategoryId": "1230153",
+              "bib": 311,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Kristian Stokke Selnes",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 9,
+              "timeMs": 1074000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6502116168077921",
+              "sourceParticipantId": "6502116168077921",
+              "sourceCategoryId": "1230163",
+              "bib": 278,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Emil Haseth Balestrand",
+                "club": "Ranheim SK"
+              },
+              "place": 14,
+              "timeMs": 1083000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6324105772631563",
+              "sourceParticipantId": "6324105772631563",
+              "sourceCategoryId": "1230169",
+              "bib": 322,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Eira Ovesen",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 1083000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5999743801611109",
+              "sourceParticipantId": "5999743801611109",
+              "sourceCategoryId": "1230169",
+              "bib": 325,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Silje Vang",
+                "club": "Tynset IF"
+              },
+              "place": 4,
+              "timeMs": 1085000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5124607378740310",
+              "sourceParticipantId": "5124607378740310",
+              "sourceCategoryId": "1230169",
+              "bib": 328,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Marit Storler Snøfugl",
+                "club": "Byåsen IL"
+              },
+              "place": 5,
+              "timeMs": 1094000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5535476181195743",
+              "sourceParticipantId": "5535476181195743",
+              "sourceCategoryId": "1230161",
+              "bib": 337,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Johanna Stjern Strand",
+                "club": "Byåsen IL"
+              },
+              "place": 4,
+              "timeMs": 1095000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6306390796592378",
+              "sourceParticipantId": "6306390796592378",
+              "sourceCategoryId": "1230152",
+              "bib": 366,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Lone Vaagen",
+                "club": "Rennebu IL"
+              },
+              "place": 5,
+              "timeMs": 1111000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6176065140205850",
+              "sourceParticipantId": "6176065140205850",
+              "sourceCategoryId": "1230153",
+              "bib": 306,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Lucas Hoff Fernandes",
+                "club": "Orkdal IL"
+              },
+              "place": 10,
+              "timeMs": 1133000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5839039765639930",
+              "sourceParticipantId": "5839039765639930",
+              "sourceCategoryId": "1230165",
+              "bib": 352,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Ella Aslaksen Røed",
+                "club": "Molde og Omegn IF"
+              },
+              "place": 6,
+              "timeMs": 1133000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5624199295364439",
+              "sourceParticipantId": "5624199295364439",
+              "sourceCategoryId": "1230169",
+              "bib": 321,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Irene Storler Snøfugl",
+                "club": "Byåsen IL"
+              },
+              "place": 6,
+              "timeMs": 1142000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6457907683812934",
+              "sourceParticipantId": "6457907683812934",
+              "sourceCategoryId": "1230161",
+              "bib": 336,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Sigrid Fjærestad Toftaker",
+                "club": "Strindheim IL"
+              },
+              "place": 5,
+              "timeMs": 1152000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5885766215779410",
+              "sourceParticipantId": "5885766215779410",
+              "sourceCategoryId": "1230153",
+              "bib": 302,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Marius Flønes",
+                "club": "Selbu IL"
+              },
+              "place": 11,
+              "timeMs": 1158000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:4664890223079187",
+              "sourceParticipantId": "4664890223079187",
+              "sourceCategoryId": "1230153",
+              "bib": 307,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Sondre Aunan",
+                "club": "Skaun IL"
+              },
+              "place": 12,
+              "timeMs": 1159000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6355294851098970",
+              "sourceParticipantId": "6355294851098970",
+              "sourceCategoryId": "1230161",
+              "bib": 335,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Ane Størseth Bjørnå",
+                "club": "IL Varden Meråker"
+              },
+              "place": 6,
+              "timeMs": 1193000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5884669681868117",
+              "sourceParticipantId": "5884669681868117",
+              "sourceCategoryId": "1230169",
+              "bib": 319,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Edel Gellein",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 1209000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5493526078529942",
+              "sourceParticipantId": "5493526078529942",
+              "sourceCategoryId": "1230161",
+              "bib": 332,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Synnøve Aam",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 1228000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6533177640424909",
+              "sourceParticipantId": "6533177640424909",
+              "sourceCategoryId": "1230169",
+              "bib": 326,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Ellinor Lunde",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 1235000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5275916152722363",
+              "sourceParticipantId": "5275916152722363",
+              "sourceCategoryId": "1230165",
+              "bib": 354,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Nora Blekken",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 1265000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5116643906992132",
+              "sourceParticipantId": "5116643906992132",
+              "sourceCategoryId": "1230161",
+              "bib": 333,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Malene Brennås",
+                "club": "Haltdalen IL"
+              },
+              "place": 8,
+              "timeMs": 1275000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5904779168578764",
+              "sourceParticipantId": "5904779168578764",
+              "sourceCategoryId": "1230161",
+              "bib": 344,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Synne Brennås",
+                "club": "Haltdalen IL"
+              },
+              "place": 9,
+              "timeMs": 1313000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:6509456140580934",
+              "sourceParticipantId": "6509456140580934",
+              "sourceCategoryId": "1230169",
+              "bib": 324,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Mia Brattbakk Lyngen",
+                "club": "Malvik IL"
+              },
+              "place": 9,
+              "timeMs": 1381000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5733909925345266",
+              "sourceParticipantId": "5733909925345266",
+              "sourceCategoryId": "1230151",
+              "bib": 374,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Elvira KVARME",
+                "club": "Strindheim IL"
+              },
+              "place": 6,
+              "timeMs": 1461000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328168:5896840377297139",
+              "sourceParticipantId": "5896840377297139",
+              "sourceCategoryId": "1230163",
+              "bib": 286,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Tore Min-Jae Hilstad",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 15,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:4822826831676008",
+              "sourceParticipantId": "4822826831676008",
+              "sourceCategoryId": "1230165",
+              "bib": 357,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Ragnhild Nygård Bjerkås",
+                "club": "Rennebu IL"
+              },
+              "place": 8,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:4772574811453870",
+              "sourceParticipantId": "4772574811453870",
+              "sourceCategoryId": "1230161",
+              "bib": 345,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Tonje Bjørkli",
+                "club": "Selbuskogen Hundekjørerklubb"
+              },
+              "place": 10,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6427424735179737",
+              "sourceParticipantId": "6427424735179737",
+              "sourceCategoryId": "1230169",
+              "bib": 318,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Pia Halderager Ervik",
+                "club": "Byåsen IL"
+              },
+              "place": 10,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5071438557548919",
+              "sourceParticipantId": "5071438557548919",
+              "sourceCategoryId": "1230161",
+              "bib": 338,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Martine Rød Feragen",
+                "club": "Tynset IF"
+              },
+              "place": 11,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6042844337933027",
+              "sourceParticipantId": "6042844337933027",
+              "sourceCategoryId": "1230161",
+              "bib": 340,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Signe Husby Grandetrø",
+                "club": "Skaun IL"
+              },
+              "place": 12,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:4786030543313603",
+              "sourceParticipantId": "4786030543313603",
+              "sourceCategoryId": "1230151",
+              "bib": 371,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Nora Hafsmo",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6465748766952728",
+              "sourceParticipantId": "6465748766952728",
+              "sourceCategoryId": "1230152",
+              "bib": 363,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Johanne Jensås",
+                "club": "Strindheim IL"
+              },
+              "place": 6,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:4911078272252657",
+              "sourceParticipantId": "4911078272252657",
+              "sourceCategoryId": "1230152",
+              "bib": 365,
+              "category": "K 18 år",
+              "athlete": {
+                "name": "Elise Kastås-Asbøll",
+                "club": "Orkdal IL"
+              },
+              "place": 7,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5086234974017824",
+              "sourceParticipantId": "5086234974017824",
+              "sourceCategoryId": "1230163",
+              "bib": 287,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Eirik Mæhlum Krüger",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 16,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6449536765780409",
+              "sourceParticipantId": "6449536765780409",
+              "sourceCategoryId": "1230161",
+              "bib": 331,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Thea Fanavoll Løftamo",
+                "club": "Trønder-Lyn IL - Ski"
+              },
+              "place": 13,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5953908398358201",
+              "sourceParticipantId": "5953908398358201",
+              "sourceCategoryId": "1230169",
+              "bib": 320,
+              "category": "J 16 år",
+              "athlete": {
+                "name": "Mia Moen Mikkelsen",
+                "club": "Tynset IF"
+              },
+              "place": 11,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6113772993227796",
+              "sourceParticipantId": "6113772993227796",
+              "sourceCategoryId": "1230153",
+              "bib": 303,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Mikkel Moen Mikkelsen",
+                "club": "Tynset IF"
+              },
+              "place": 13,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6435107701970977",
+              "sourceParticipantId": "6435107701970977",
+              "sourceCategoryId": "1230161",
+              "bib": 339,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Eline Moen",
+                "club": "Tynset IF"
+              },
+              "place": 14,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5021538027056084",
+              "sourceParticipantId": "5021538027056084",
+              "sourceCategoryId": "1230163",
+              "bib": 283,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Petter Vea Monseth",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 17,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5569413191046094",
+              "sourceParticipantId": "5569413191046094",
+              "sourceCategoryId": "1230161",
+              "bib": 334,
+              "category": "J 15 år",
+              "athlete": {
+                "name": "Ida Bakken Nesseth",
+                "club": "Tynset IF"
+              },
+              "place": 15,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:4930103215141190",
+              "sourceParticipantId": "4930103215141190",
+              "sourceCategoryId": "1230153",
+              "bib": 310,
+              "category": "G 15 år",
+              "athlete": {
+                "name": "Sander Reiten",
+                "club": "Singsås IL"
+              },
+              "place": 14,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:4682419020533811",
+              "sourceParticipantId": "4682419020533811",
+              "sourceCategoryId": "1230163",
+              "bib": 284,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Ole Værdal",
+                "club": "Inderøy IL"
+              },
+              "place": 18,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:6068369741302102",
+              "sourceParticipantId": "6068369741302102",
+              "sourceCategoryId": "1230151",
+              "bib": 370,
+              "category": "K 19-20 år",
+              "athlete": {
+                "name": "Lisa Sæther Verdenius",
+                "club": "Tolga IL"
+              },
+              "place": 8,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5773541413795044",
+              "sourceParticipantId": "5773541413795044",
+              "sourceCategoryId": "1230165",
+              "bib": 355,
+              "category": "K 17 år",
+              "athlete": {
+                "name": "Maria Sæther Verdenius",
+                "club": "Tolga IL"
+              },
+              "place": 9,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328168:5692618194502479",
+              "sourceParticipantId": "5692618194502479",
+              "sourceCategoryId": "1230163",
+              "bib": 279,
+              "category": "G 16 år",
+              "athlete": {
+                "name": "Syver Einum Wikan",
+                "club": "Meldal Sportsklubb"
+              },
+              "place": 19,
+              "timeMs": null,
+              "status": "unknown"
+            }
+          ]
+        },
+        {
+          "id": "eqtiming:80385:328170",
+          "sourceRaceId": "328170",
+          "sourceUrl": "https://www.eqtiming.com/api/events/80385/races/328170/results/overall",
+          "name": "10 km",
+          "distanceMeters": 10000,
+          "dataStatus": "complete",
+          "notes": [
+            "Alle 61 resultatlinjene fra kilden er med.",
+            "13 resultatlinje(r) mangler gyldig sluttid."
+          ],
+          "results": [
+            {
+              "id": "eqtiming:80385:328170:6705313868855074",
+              "sourceParticipantId": "6705313868855074",
+              "sourceCategoryId": "1230157",
+              "bib": 452,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Håkon Skaanes",
+                "club": "Strindheim IL"
+              },
+              "place": 1,
+              "timeMs": 1448000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5215228623452816",
+              "sourceParticipantId": "5215228623452816",
+              "sourceCategoryId": "1230166",
+              "bib": 418,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Olav Fugelsøy",
+                "club": "Surnadal IL"
+              },
+              "place": 1,
+              "timeMs": 1458000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5649560376926562",
+              "sourceParticipantId": "5649560376926562",
+              "sourceCategoryId": "1230159",
+              "bib": 407,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Markus Rekstad",
+                "club": "Byåsen IL"
+              },
+              "place": 1,
+              "timeMs": 1464000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6498960342368678",
+              "sourceParticipantId": "6498960342368678",
+              "sourceCategoryId": "1230166",
+              "bib": 421,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Eirik Høgli",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 1488000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4814029944202101",
+              "sourceParticipantId": "4814029944202101",
+              "sourceCategoryId": "1230166",
+              "bib": 428,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Ottar Rekstad",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 1494000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5348757886003638",
+              "sourceParticipantId": "5348757886003638",
+              "sourceCategoryId": "1230166",
+              "bib": 426,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Halvor Kvennås",
+                "club": "Byåsen IL"
+              },
+              "place": 4,
+              "timeMs": 1501000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5163470460174677",
+              "sourceParticipantId": "5163470460174677",
+              "sourceCategoryId": "1230159",
+              "bib": 413,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Vegard Sundal",
+                "club": "Byåsen IL"
+              },
+              "place": 2,
+              "timeMs": 1502000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5157042692189753",
+              "sourceParticipantId": "5157042692189753",
+              "sourceCategoryId": "1230166",
+              "bib": 427,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Henrik Garmo Hov",
+                "club": "Byåsen IL"
+              },
+              "place": 5,
+              "timeMs": 1507000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4735606561438565",
+              "sourceParticipantId": "4735606561438565",
+              "sourceCategoryId": "1230166",
+              "bib": 438,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Håkon Bøklep",
+                "club": "Surnadal IL"
+              },
+              "place": 6,
+              "timeMs": 1510000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6643728982596082",
+              "sourceParticipantId": "6643728982596082",
+              "sourceCategoryId": "1230166",
+              "bib": 429,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Andreas Sundal",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 1512000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6699772765085473",
+              "sourceParticipantId": "6699772765085473",
+              "sourceCategoryId": "1230159",
+              "bib": 403,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Linus Stjern Strand",
+                "club": "Byåsen IL"
+              },
+              "place": 3,
+              "timeMs": 1513000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6250903570555300",
+              "sourceParticipantId": "6250903570555300",
+              "sourceCategoryId": "1230166",
+              "bib": 422,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Emil Aslaksen Røed",
+                "club": "Molde og Omegn IF / MVS"
+              },
+              "place": 8,
+              "timeMs": 1524000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5891451724948725",
+              "sourceParticipantId": "5891451724948725",
+              "sourceCategoryId": "1230157",
+              "bib": 455,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Sander Lillebudal",
+                "club": "Leik, IL"
+              },
+              "place": 2,
+              "timeMs": 1535000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5607462076297499",
+              "sourceParticipantId": "5607462076297499",
+              "sourceCategoryId": "1230166",
+              "bib": 441,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Kristian Viken Strand",
+                "club": "Byåsen IL"
+              },
+              "place": 9,
+              "timeMs": 1540000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6216484993605783",
+              "sourceParticipantId": "6216484993605783",
+              "sourceCategoryId": "1230159",
+              "bib": 401,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Mats Nergård",
+                "club": "Orkdal IL"
+              },
+              "place": 4,
+              "timeMs": 1544000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6749025942855963",
+              "sourceParticipantId": "6749025942855963",
+              "sourceCategoryId": "1230166",
+              "bib": 423,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Endre Sæterbø Nielsen",
+                "club": "Strindheim IL"
+              },
+              "place": 10,
+              "timeMs": 1555000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6451857223766891",
+              "sourceParticipantId": "6451857223766891",
+              "sourceCategoryId": "1230166",
+              "bib": 434,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Noah Rønningen Boge",
+                "club": "Oseberg Skilag"
+              },
+              "place": 11,
+              "timeMs": 1564000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4719668339339917",
+              "sourceParticipantId": "4719668339339917",
+              "sourceCategoryId": "1230166",
+              "bib": 417,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Sigurd Ekle-Danielsen",
+                "club": "Strindheim IL"
+              },
+              "place": 12,
+              "timeMs": 1566000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5896808004375902",
+              "sourceParticipantId": "5896808004375902",
+              "sourceCategoryId": "1230157",
+              "bib": 453,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Adrian Oanes Sjøli",
+                "club": "Klæbu IL"
+              },
+              "place": 3,
+              "timeMs": 1566000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6343847972800968",
+              "sourceParticipantId": "6343847972800968",
+              "sourceCategoryId": "1230166",
+              "bib": 419,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Haakon Oddebug",
+                "club": "Kyrksæterøra IL / MVS"
+              },
+              "place": 13,
+              "timeMs": 1570000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5451378762993510",
+              "sourceParticipantId": "5451378762993510",
+              "sourceCategoryId": "1230157",
+              "bib": 451,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Håkon Gorseth Halvorsen",
+                "club": "Støren Sportsklubb"
+              },
+              "place": 4,
+              "timeMs": 1572000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5682659329144101",
+              "sourceParticipantId": "5682659329144101",
+              "sourceCategoryId": "1230166",
+              "bib": 433,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Ola Gjøen Megård",
+                "club": "Molde og Omegn IF / MVS"
+              },
+              "place": 14,
+              "timeMs": 1578000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5141245029929820",
+              "sourceParticipantId": "5141245029929820",
+              "sourceCategoryId": "1230159",
+              "bib": 404,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Filip Bjørgen Leinslie",
+                "club": "Lundamo IL"
+              },
+              "place": 5,
+              "timeMs": 1580000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4826404507942298",
+              "sourceParticipantId": "4826404507942298",
+              "sourceCategoryId": "1230171",
+              "bib": 389,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Odin Belsvik",
+                "club": "Rognes IL"
+              },
+              "place": 1,
+              "timeMs": 1586000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5110704335438394",
+              "sourceParticipantId": "5110704335438394",
+              "sourceCategoryId": "1230171",
+              "bib": 392,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Ludwik Monsrud-Sikorski",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 2,
+              "timeMs": 1596000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6213041073980400",
+              "sourceParticipantId": "6213041073980400",
+              "sourceCategoryId": "1230159",
+              "bib": 406,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Magnus Lande",
+                "club": "Byåsen IL"
+              },
+              "place": 6,
+              "timeMs": 1602000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5994129618454455",
+              "sourceParticipantId": "5994129618454455",
+              "sourceCategoryId": "1230166",
+              "bib": 424,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Jørgen Storli",
+                "club": "Strindheim IL"
+              },
+              "place": 15,
+              "timeMs": 1605000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4722847035944699",
+              "sourceParticipantId": "4722847035944699",
+              "sourceCategoryId": "1230159",
+              "bib": 411,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Sivert Mørch",
+                "club": "Byåsen IL"
+              },
+              "place": 7,
+              "timeMs": 1622000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4573503792565524",
+              "sourceParticipantId": "4573503792565524",
+              "sourceCategoryId": "1230166",
+              "bib": 425,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Oscar Skjetlein",
+                "club": "Byåsen IL"
+              },
+              "place": 16,
+              "timeMs": 1626000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6391420599082865",
+              "sourceParticipantId": "6391420599082865",
+              "sourceCategoryId": "1230166",
+              "bib": 437,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Iver Lund Gjerde",
+                "club": "Byåsen IL"
+              },
+              "place": 16,
+              "timeMs": 1626000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5168464497915695",
+              "sourceParticipantId": "5168464497915695",
+              "sourceCategoryId": "1230166",
+              "bib": 440,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Sverre Smistad",
+                "club": "Byåsen IL"
+              },
+              "place": 18,
+              "timeMs": 1650000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5073303011768424",
+              "sourceParticipantId": "5073303011768424",
+              "sourceCategoryId": "1230159",
+              "bib": 414,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Henrik Sæterbø Nielsen",
+                "club": "Strindheim IL"
+              },
+              "place": 8,
+              "timeMs": 1662000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5016187546682804",
+              "sourceParticipantId": "5016187546682804",
+              "sourceCategoryId": "1230171",
+              "bib": 391,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Martin Randli Elden",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 3,
+              "timeMs": 1675000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6051014840213136",
+              "sourceParticipantId": "6051014840213136",
+              "sourceCategoryId": "1230171",
+              "bib": 396,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Iver Grøtheim Horghagen",
+                "club": "Melhus IL"
+              },
+              "place": 4,
+              "timeMs": 1678000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6222937910466883",
+              "sourceParticipantId": "6222937910466883",
+              "sourceCategoryId": "1230157",
+              "bib": 450,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Endre Engtrø Husby",
+                "club": "Leinstrand IL"
+              },
+              "place": 5,
+              "timeMs": 1680000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4651136475128598",
+              "sourceParticipantId": "4651136475128598",
+              "sourceCategoryId": "1230157",
+              "bib": 444,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Lars Lystad Svorkdal",
+                "club": "Svorkmo N.O.I. / Team Knyken"
+              },
+              "place": 6,
+              "timeMs": 1689000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4649073555967483",
+              "sourceParticipantId": "4649073555967483",
+              "sourceCategoryId": "1230157",
+              "bib": 449,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Tobias Grendstad",
+                "club": "Klæbu IL"
+              },
+              "place": 6,
+              "timeMs": 1689000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5156900706344836",
+              "sourceParticipantId": "5156900706344836",
+              "sourceCategoryId": "1230157",
+              "bib": 448,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Niklas Almås",
+                "club": "Byåsen IL"
+              },
+              "place": 8,
+              "timeMs": 1714000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4672148688540517",
+              "sourceParticipantId": "4672148688540517",
+              "sourceCategoryId": "1230171",
+              "bib": 390,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Gustav Standal",
+                "club": "Lånke IL / MVS"
+              },
+              "place": 5,
+              "timeMs": 1754000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5651198507714235",
+              "sourceParticipantId": "5651198507714235",
+              "sourceCategoryId": "1230166",
+              "bib": 432,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Oliver Furuhaug",
+                "club": "Byåsen IL"
+              },
+              "place": 19,
+              "timeMs": 1789000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5027642105855617",
+              "sourceParticipantId": "5027642105855617",
+              "sourceCategoryId": "1230157",
+              "bib": 454,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Eivind Næve",
+                "club": "Leik, IL"
+              },
+              "place": 9,
+              "timeMs": 1807000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5264838138463715",
+              "sourceParticipantId": "5264838138463715",
+              "sourceCategoryId": "1230171",
+              "bib": 393,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Pelle-Linus Hansen",
+                "club": "Buvik IL"
+              },
+              "place": 6,
+              "timeMs": 1809000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:5049370931969816",
+              "sourceParticipantId": "5049370931969816",
+              "sourceCategoryId": "1230171",
+              "bib": 395,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Marius Wågsæther Femoen",
+                "club": "Molde og Omegn IF"
+              },
+              "place": 6,
+              "timeMs": 1809000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4695453882135256",
+              "sourceParticipantId": "4695453882135256",
+              "sourceCategoryId": "1230171",
+              "bib": 394,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Edvard Hagen Kvål",
+                "club": "Lånke IL / MVS"
+              },
+              "place": 8,
+              "timeMs": 1842000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6398135834697634",
+              "sourceParticipantId": "6398135834697634",
+              "sourceCategoryId": "1230157",
+              "bib": 447,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Frederik Arent Rogstad",
+                "club": "Njård"
+              },
+              "place": 10,
+              "timeMs": 1908000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6038348092555137",
+              "sourceParticipantId": "6038348092555137",
+              "sourceCategoryId": "1230171",
+              "bib": 397,
+              "category": "M 17 år",
+              "athlete": {
+                "name": "Ulrik Murbrekk",
+                "club": "Hommelvik IL / MVS"
+              },
+              "place": 9,
+              "timeMs": 2027000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6556515448047196",
+              "sourceParticipantId": "6556515448047196",
+              "sourceCategoryId": "1230166",
+              "bib": 436,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Lars Skarsbakk",
+                "club": "Malvik IL / MVS"
+              },
+              "place": 20,
+              "timeMs": 2033000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:4865902331534738",
+              "sourceParticipantId": "4865902331534738",
+              "sourceCategoryId": "1230159",
+              "bib": 402,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Jonatan Fuglesang Skei",
+                "club": "Sportsklubben Nessegutten"
+              },
+              "place": 9,
+              "timeMs": 2080000,
+              "status": "finished"
+            },
+            {
+              "id": "eqtiming:80385:328170:6150139024073220",
+              "sourceParticipantId": "6150139024073220",
+              "sourceCategoryId": "1230159",
+              "bib": 408,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Sivert Gudding Barli",
+                "club": "Vinne Skilag"
+              },
+              "place": 10,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5190237203574253",
+              "sourceParticipantId": "5190237203574253",
+              "sourceCategoryId": "1230159",
+              "bib": 412,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Eivind Ekle-Danielsen",
+                "club": "Strindheim IL"
+              },
+              "place": 11,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5852863364984342",
+              "sourceParticipantId": "5852863364984342",
+              "sourceCategoryId": "1230159",
+              "bib": 405,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Fredrik Aune Aakerli",
+                "club": "Heimdal-Ski"
+              },
+              "place": 12,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5765145997334362",
+              "sourceParticipantId": "5765145997334362",
+              "sourceCategoryId": "1230157",
+              "bib": 446,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Morten Grut",
+                "club": "Meldal Sportsklubb / Team Knyken"
+              },
+              "place": 11,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5413568656329165",
+              "sourceParticipantId": "5413568656329165",
+              "sourceCategoryId": "1230166",
+              "bib": 439,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Jakob Kjerstadmo",
+                "club": "Ringkollen SK"
+              },
+              "place": 21,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5877141118696322",
+              "sourceParticipantId": "5877141118696322",
+              "sourceCategoryId": "1230159",
+              "bib": 400,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Jørgen Kjerstadmo",
+                "club": "Ringkollen SK"
+              },
+              "place": 13,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:4602155473417857",
+              "sourceParticipantId": "4602155473417857",
+              "sourceCategoryId": "1230166",
+              "bib": 430,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Sondre Mæhlum Krüger",
+                "club": "Byaasen Skiklub"
+              },
+              "place": 22,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:4674922528742255",
+              "sourceParticipantId": "4674922528742255",
+              "sourceCategoryId": "1230166",
+              "bib": 431,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Benjamin Kulsetås",
+                "club": "Strindheim IL"
+              },
+              "place": 23,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5359258364597599",
+              "sourceParticipantId": "5359258364597599",
+              "sourceCategoryId": "1230159",
+              "bib": 409,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Halvor Sellesbakk",
+                "club": "Byåsen IL"
+              },
+              "place": 14,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:6619221371910565",
+              "sourceParticipantId": "6619221371910565",
+              "sourceCategoryId": "1230166",
+              "bib": 420,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Sondre Holås Sødring",
+                "club": "IL Varden Meråker / MVS"
+              },
+              "place": 24,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:6643591943049541",
+              "sourceParticipantId": "6643591943049541",
+              "sourceCategoryId": "1230159",
+              "bib": 410,
+              "category": "M 18 år",
+              "athlete": {
+                "name": "Teodor Thorsø",
+                "club": "Heimdal-Ski / MVS"
+              },
+              "place": 15,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5030559816183644",
+              "sourceParticipantId": "5030559816183644",
+              "sourceCategoryId": "1230157",
+              "bib": 445,
+              "category": "Menn senior",
+              "athlete": {
+                "name": "Magnus Thorstensen",
+                "club": "Strindheim IL"
+              },
+              "place": 12,
+              "timeMs": null,
+              "status": "unknown"
+            },
+            {
+              "id": "eqtiming:80385:328170:5213867789927622",
+              "sourceParticipantId": "5213867789927622",
+              "sourceCategoryId": "1230166",
+              "bib": 435,
+              "category": "M 19-20 år",
+              "athlete": {
+                "name": "Stian Lande Vik",
+                "club": "Byåsen IL"
+              },
+              "place": 25,
+              "timeMs": null,
+              "status": "unknown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nsf-timing:2446",
+      "source": {
+        "provider": "nsf-timing",
+        "eventId": null,
+        "url": "https://live.nsftiming.no/"
+      },
+      "name": null,
+      "date": "2026-03-28",
+      "location": null,
+      "races": [
+        {
+          "id": "nsf-timing:2446",
+          "sourceRaceId": "2446",
+          "sourceUrl": "https://live.api.nsftiming.no/api/livePG/GetRaceBootstrap/2446",
+          "name": null,
+          "distanceMeters": null,
+          "dataStatus": "source-only",
+          "notes": [
+            "The bootstrap contains athletes and timing data, but normalized final places and times have not been derived yet."
+          ],
+          "results": []
+        }
+      ]
+    }
+  ]
+}

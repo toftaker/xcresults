@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Resultater fra langrenn, sortert på renn og aldersklasse."
+    />
+    <meta name="theme-color" content="#f4f6f2" />
+    <title>Langrennsresultater</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Langrennsresultater – hjem">
+        <span class="brand-mark" aria-hidden="true">XC</span>
+        <span class="brand-name">Langrenns<span>resultater</span></span>
+      </a>
+      <span class="season-chip">Sesongen 2025/2026</span>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> RESULTATER PÅ TVERS</p>
+        <h1 id="page-title">Skiglede,<br /><span>målt i sekunder.</span></h1>
+        <p class="intro-copy">
+          Finn rennet du leter etter, og se resultatene samlet per aldersklasse.
+        </p>
+      </section>
+
+      <p class="error-message" id="load-error" role="alert" hidden></p>
+
+      <div class="results-layout" id="results-app" aria-busy="true">
+        <aside class="event-panel" aria-labelledby="event-list-title">
+          <div class="panel-heading">
+            <div>
+              <p class="section-label">UTVALG</p>
+              <h2 id="event-list-title">Eksempelrenn</h2>
+            </div>
+            <span class="event-count" id="event-count">–</span>
+          </div>
+          <div class="event-list" id="event-list">
+            <p class="loading-copy">Laster renn …</p>
+          </div>
+          <p class="panel-footnote">
+            Data fra eTiming og NSF-Timing
+          </p>
+        </aside>
+
+        <section class="result-panel" aria-labelledby="selected-event-name">
+          <div class="result-heading">
+            <div>
+              <p class="event-kicker" id="event-kicker"></p>
+              <h2 id="selected-event-name">Laster resultater …</h2>
+              <p class="event-location" id="event-location"></p>
+            </div>
+            <span class="provider-badge" id="provider-badge" hidden></span>
+          </div>
+
+          <div class="filters" id="filters" hidden>
+            <label class="filter-field" id="race-filter" hidden>
+              <span>Renn</span>
+              <select id="race-select"></select>
+            </label>
+            <label class="filter-field">
+              <span>Aldersklasse</span>
+              <select id="category-select"></select>
+            </label>
+            <p class="result-count" id="result-count"></p>
+          </div>
+
+          <div class="result-content" id="result-content" aria-live="polite">
+            <p class="loading-copy">Henter resultatdata …</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Langrennsresultater</span>
+      <span>Et åpent prosjekt for norske skirenn</span>
+    </footer>
+  </body>
+</html>

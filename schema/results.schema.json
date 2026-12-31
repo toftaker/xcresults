@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cross-country skiing results dataset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "season", "events"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "season": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "startDate", "endDate"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{4}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "startDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "endDate": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source", "name", "date", "location", "races"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["provider", "eventId", "url"],
+          "properties": {
+            "provider": {
+              "type": "string",
+              "enum": ["eqtiming", "nsf-timing"]
+            },
+            "eventId": {
+              "type": ["string", "null"]
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "name": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "date": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "location": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["name", "countryCode"],
+          "properties": {
+            "name": {
+              "type": ["string", "null"],
+              "minLength": 1
+            },
+            "countryCode": {
+              "type": ["string", "null"],
+              "pattern": "^[A-Z]{3}$"
+            }
+          }
+        },
+        "races": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/race"
+          }
+        }
+      }
+    },
+    "race": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sourceRaceId",
+        "sourceUrl",
+        "name",
+        "distanceMeters",
+        "dataStatus",
+        "results"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceRaceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "name": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "distanceMeters": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "dataStatus": {
+          "type": "string",
+          "enum": ["complete", "partial", "source-only"]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/result"
+          }
+        }
+      }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sourceParticipantId",
+        "sourceCategoryId",
+        "bib",
+        "category",
+        "athlete",
+        "place",
+        "timeMs",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceParticipantId": {
+          "type": ["string", "null"]
+        },
+        "sourceCategoryId": {
+          "type": ["string", "null"]
+        },
+        "bib": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "category": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "athlete": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "club"],
+          "properties": {
+            "name": {
+              "type": ["string", "null"],
+              "minLength": 1
+            },
+            "club": {
+              "type": ["string", "null"],
+              "minLength": 1
+            }
+          }
+        },
+        "place": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "timeMs": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "status": {
+          "type": "string",
+          "enum": ["finished", "dnf", "dns", "dsq", "unknown"]
+        }
+      }
+    }
+  }
+}
