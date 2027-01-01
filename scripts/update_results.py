@@ -3,7 +3,7 @@ import re
 import tempfile
 import time
 from calendar import monthrange
-from datetime import date
+from datetime import date, timedelta
 from decimal import Decimal
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -19,6 +19,7 @@ NSF_API_BASE_URL = "https://live.api.nsftiming.no/api/livePG"
 EVENT_ID = "80385"
 EVENT_KEY = f"eqtiming:{EVENT_ID}"
 PAGE_LIMIT = 1000
+NSF_PAGE_LIMIT = 40
 MAX_ATTEMPTS = 3
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 SEASON_START = "2025-07-01"
@@ -171,35 +172,47 @@ def fetch_nsf_json(path, api_key):
 
 
 def discover_nsf_events(api_key):
-    params = urlencode(
-        {
-            "FromDate": SEASON_START,
-            "ToDate": SEASON_END,
-            "order": "asc",
-        }
-    )
-    races = fetch_nsf_json(f"/GetRaces?{params}", api_key)
-    if not isinstance(races, list):
-        raise RuntimeError("NSF-Timing race discovery returned an unexpected response")
+    discovered = {}
+    intervals = [(date.fromisoformat(SEASON_START), date.fromisoformat(SEASON_END))]
+    while intervals:
+        start, end = intervals.pop()
+        params = urlencode(
+            {
+                "FromDate": start.isoformat(),
+                "ToDate": end.isoformat(),
+                "order": "asc",
+            }
+        )
+        races = fetch_nsf_json(f"/GetRaces?{params}", api_key)
+        if not isinstance(races, list):
+            raise RuntimeError("NSF-Timing race discovery returned an unexpected response")
+        if len(races) >= NSF_PAGE_LIMIT:
+            if start == end:
+                raise RuntimeError(
+                    f"NSF-Timing returned {len(races)} races for {start}; "
+                    "the response may be incomplete"
+                )
+            midpoint = start + (end - start) // 2
+            intervals.extend(
+                [(midpoint + timedelta(days=1), end), (start, midpoint)]
+            )
+            continue
 
-    discovered = []
-    for race in races:
-        race_id = race.get("Id")
-        if race_id is None:
-            continue
-        if race.get("RaceVisible") is False:
-            continue
-        if race.get("Federation") not in (
-            None,
-            "Norges Skiforbund Langrenn",
-        ):
-            continue
-        race_date = race.get("RaceDateOnly")
-        if isinstance(race_date, str) and SEASON_START <= race_date <= SEASON_END:
-            discovered.append(race)
+        for race in races:
+            race_id = race.get("Id")
+            if race_id is None or race.get("RaceVisible") is False:
+                continue
+            if race.get("Federation") not in (
+                None,
+                "Norges Skiforbund Langrenn",
+            ):
+                continue
+            race_date = race.get("RaceDateOnly")
+            if isinstance(race_date, str) and SEASON_START <= race_date <= SEASON_END:
+                discovered[str(race_id)] = race
 
     return sorted(
-        discovered,
+        discovered.values(),
         key=lambda race: (
             race.get("RaceDateOnly") or "",
             str(race.get("Id") or ""),

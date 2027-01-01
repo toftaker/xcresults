@@ -1,10 +1,12 @@
 from copy import deepcopy
 import unittest
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
 
 from scripts.update_results import (
     EVENT_KEY,
     discover_eqtiming_events,
+    discover_nsf_events,
     normalize_nsf_results,
     normalize_results,
     race_key,
@@ -207,6 +209,41 @@ class NormalizeResultsTests(unittest.TestCase):
             self.assertEqual(body["federationIds"], [32])
             self.assertEqual(body["sportIds"], [2])
             self.assertEqual(body["regionIds"], [4732])
+
+    def test_nsf_discovery_splits_capped_responses_and_filters_results(self):
+        races = [
+            {"Id": "1", "RaceDateOnly": "2025-12-31"},
+            {"Id": "2", "RaceDateOnly": "2026-01-01"},
+            {"Id": "3", "RaceDateOnly": "2026-01-01", "RaceVisible": False},
+            {"Id": "4", "RaceDateOnly": "2026-01-01", "Federation": "Other"},
+        ]
+
+        def fetch(path, api_key):
+            params = parse_qs(urlparse(path).query)
+            self.assertEqual(params["order"], ["asc"])
+            start, end = params["FromDate"][0], params["ToDate"][0]
+            if start == "2025-12-31" and end == "2026-01-01":
+                return races * 10
+            return [race for race in races if start <= race["RaceDateOnly"] <= end]
+
+        with (
+            patch("scripts.update_results.SEASON_START", "2025-12-31"),
+            patch("scripts.update_results.SEASON_END", "2026-01-01"),
+            patch("scripts.update_results.fetch_nsf_json", side_effect=fetch) as fetch_mock,
+        ):
+            events = discover_nsf_events("test-key")
+
+        self.assertEqual([event["Id"] for event in events], ["1", "2"])
+        self.assertEqual(fetch_mock.call_count, 3)
+
+    def test_nsf_discovery_rejects_a_capped_single_day(self):
+        with (
+            patch("scripts.update_results.SEASON_START", "2026-02-15"),
+            patch("scripts.update_results.SEASON_END", "2026-02-15"),
+            patch("scripts.update_results.fetch_nsf_json", return_value=[{}] * 40),
+        ):
+            with self.assertRaisesRegex(RuntimeError, "2026-02-15.*incomplete"):
+                discover_nsf_events("test-key")
 
 
 if __name__ == "__main__":

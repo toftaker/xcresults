@@ -26,4 +26,6 @@ Frontend er statisk og kan publiseres direkte med GitHub Pages. Kjør lokalt fra
 
 Kjør `python3 scripts/update_results.py` for å hente renn lokalt fra eTiming og NSF-Timing. Importeren søker etter publiserte langrennarrangement fra Sør-Trøndelag skikrets i sesongen 2025/2026, oppdaterer offentlige eTiming-renn og normaliserer NSF-Timing-resultater fra deres race-bootstrap-data. Importen avbryter ufullstendige eller inkonsistente resultater og bevarer andre arrangement i JSON-filen.
 
+NSF-Timing returnerer maksimalt 40 renn per søk. Importeren deler derfor opp sesongen ved behov, og avbryter uten å lagre hvis ett enkelt døgn når denne grensen.
+
 GitHub Actions-jobben i `.github/workflows/update-results.yml` kjører ukentlig mandag kl. 05:15 UTC og kan også startes manuelt fra fanen Actions. Den committer bare når dataene faktisk er endret. Liveres er foreløpig ikke automatisert.
