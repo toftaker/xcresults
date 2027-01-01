@@ -14,6 +14,8 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "season-2025-2026.json"
 API_BASE_URL = "https://www.eqtiming.com/api"
+NSF_LIVE_URL = "https://live.nsftiming.no"
+NSF_API_BASE_URL = "https://live.api.nsftiming.no/api/livePG"
 EVENT_ID = "80385"
 EVENT_KEY = f"eqtiming:{EVENT_ID}"
 PAGE_LIMIT = 1000
@@ -111,6 +113,100 @@ def post_json(path, payload):
     return result
 
 
+def discover_nsf_api_key():
+    html_url = f"{NSF_LIVE_URL}/"
+    request = Request(
+        html_url,
+        headers={"User-Agent": "xcresults-data-import/1.0"},
+    )
+    with urlopen(request, timeout=30) as response:
+        html = response.read().decode("utf-8")
+    asset_match = re.search(r'<script[^>]+src="([^"]+index-[^"]+\.js)"', html)
+    if not asset_match:
+        raise RuntimeError("Could not find the NSF-Timing frontend asset")
+    asset = asset_match.group(1)
+    asset_url = asset if asset.startswith("http") else f"{NSF_LIVE_URL}{asset}"
+    request = Request(
+        asset_url,
+        headers={"User-Agent": "xcresults-data-import/1.0"},
+    )
+    with urlopen(request, timeout=30) as response:
+        asset_javascript = response.read().decode("utf-8")
+    key_match = re.search(r'LIVE_API_KEY:"([^"]+)"', asset_javascript)
+    if not key_match:
+        raise RuntimeError("Could not find the NSF-Timing public API key")
+    return key_match.group(1)
+
+
+def fetch_nsf_json(path, api_key):
+    request = Request(
+        f"{NSF_API_BASE_URL}{path}",
+        headers={
+            "Accept": "application/json",
+            "X-Api-Key": api_key,
+            "User-Agent": "xcresults-data-import/1.0",
+        },
+    )
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            with urlopen(request, timeout=30) as response:
+                payload = json.load(response)
+            break
+        except HTTPError as error:
+            if error.code not in RETRYABLE_HTTP_CODES or attempt == MAX_ATTEMPTS - 1:
+                raise RuntimeError(
+                    f"NSF-Timing returned HTTP {error.code} for {path}"
+                ) from error
+            delay = 2**attempt
+        except URLError as error:
+            if attempt == MAX_ATTEMPTS - 1:
+                raise RuntimeError(
+                    f"Could not reach NSF-Timing for {path}: {error.reason}"
+                ) from error
+            delay = 2**attempt
+        time.sleep(delay)
+    if not isinstance(payload, (dict, list)):
+        raise RuntimeError(f"Unexpected NSF-Timing response from {path}")
+    return payload
+
+
+def discover_nsf_events(api_key):
+    params = urlencode(
+        {
+            "FromDate": SEASON_START,
+            "ToDate": SEASON_END,
+            "order": "asc",
+        }
+    )
+    races = fetch_nsf_json(f"/GetRaces?{params}", api_key)
+    if not isinstance(races, list):
+        raise RuntimeError("NSF-Timing race discovery returned an unexpected response")
+
+    discovered = []
+    for race in races:
+        race_id = race.get("Id")
+        if race_id is None:
+            continue
+        if race.get("RaceVisible") is False:
+            continue
+        if race.get("Federation") not in (
+            None,
+            "Norges Skiforbund Langrenn",
+        ):
+            continue
+        race_date = race.get("RaceDateOnly")
+        if isinstance(race_date, str) and SEASON_START <= race_date <= SEASON_END:
+            discovered.append(race)
+
+    return sorted(
+        discovered,
+        key=lambda race: (
+            race.get("RaceDateOnly") or "",
+            str(race.get("Id") or ""),
+        ),
+    )
+
+
 def discover_eqtiming_events():
     discovered = {}
     start = date.fromisoformat(SEASON_START)
@@ -197,6 +293,142 @@ def distance_in_meters(name):
     if not match:
         return None
     return int(Decimal(match.group(1).replace(",", ".")) * 1000)
+
+
+def normalize_nsf_results(bootstrap, result_race_key):
+    race = bootstrap.get("Race") or {}
+    athletes = bootstrap.get("Athletes") or []
+    times = bootstrap.get("Times") or {}
+    classes = race.get("Class") or {}
+    athlete_levels = bootstrap.get("AthleteLevels") or []
+
+    class_id_by_athlete = {}
+    for athlete_level in athlete_levels:
+        athlete_id = athlete_level.get("AthleteID")
+        class_id = athlete_level.get("ClassID")
+        if athlete_id is not None and class_id is not None:
+            class_id_by_athlete[str(athlete_id)] = str(class_id)
+
+    athlete_by_id = {
+        str(athlete.get("ID")): athlete
+        for athlete in athletes
+        if athlete.get("ID") is not None
+    }
+    if len(athlete_by_id) != len([
+        athlete for athlete in athletes if athlete.get("ID") is not None
+    ]):
+        raise ValueError("Duplicate NSF-Timing athlete IDs")
+
+    final_rows_by_athlete = {}
+    for level_id, ipos_times in times.items():
+        if not isinstance(ipos_times, dict):
+            continue
+        numeric_ipos = [
+            (int(ipos), rows)
+            for ipos, rows in ipos_times.items()
+            if str(ipos).isdigit() and isinstance(rows, list)
+        ]
+        if not numeric_ipos:
+            continue
+        max_ipos = max(ipos for ipos, _ in numeric_ipos)
+        for ipos, rows in numeric_ipos:
+            if ipos != max_ipos:
+                continue
+            for row in rows:
+                athlete_id = row.get("AthleteID")
+                if athlete_id is None:
+                    continue
+                athlete_id = str(athlete_id)
+                final_rows_by_athlete.setdefault(athlete_id, row)
+
+    normalized = []
+    for athlete_id, row in final_rows_by_athlete.items():
+        athlete = athlete_by_id.get(athlete_id)
+        if athlete is None:
+            raise ValueError(
+                f"No NSF-Timing athlete matches result ID {athlete_id}"
+            )
+
+        class_id = str(row.get("ClassID") or "")
+        class_id = class_id_by_athlete.get(athlete_id, class_id)
+        category = None
+        for class_key, class_record in classes.items():
+            record_id = str(class_record.get("ClassID") or "")
+            if class_id in (
+                str(class_key),
+                record_id,
+                record_id + "_" + str(race.get("Id") or ""),
+            ):
+                category = class_record.get("Name")
+                if category and class_record.get("FreeTextDistance"):
+                    category = f"{category} - {class_record['FreeTextDistance']}"
+                break
+
+        bib = row.get("Startno")
+        if bib is not None and type(bib) is not int:
+            raise ValueError(f"Invalid NSF-Timing bib for athlete {athlete_id}")
+
+        elapsed_ms = row.get("RunTimeMS")
+        if elapsed_ms is not None and (
+            type(elapsed_ms) is not int or elapsed_ms < 0
+        ):
+            raise ValueError(
+                f"Invalid NSF-Timing elapsed time for athlete {athlete_id}"
+            )
+        time_ms = elapsed_ms if elapsed_ms and elapsed_ms > 0 else None
+
+        place = row.get("RankClass")
+        if place is not None and type(place) is not int:
+            raise ValueError(
+                f"Invalid NSF-Timing category placing for athlete {athlete_id}"
+            )
+        if place is not None and place < 1:
+            place = None
+
+        name = athlete.get("FormatedName")
+        if not name:
+            name = " ".join(
+                value
+                for value in (
+                    athlete.get("FirstName"),
+                    athlete.get("LastName"),
+                )
+                if value
+            ) or None
+
+        status = "finished" if time_ms is not None else "unknown"
+        if row.get("TimeStatus") in ("DNF", "DNS", "DSQ"):
+            status = {
+                "DNF": "dnf",
+                "DNS": "dns",
+                "DSQ": "dsq",
+            }[row["TimeStatus"]]
+
+        normalized.append(
+            {
+                "id": f"{result_race_key}:{athlete_id}",
+                "sourceParticipantId": athlete_id,
+                "sourceCategoryId": class_id or None,
+                "bib": bib,
+                "category": category,
+                "athlete": {
+                    "name": name,
+                    "club": athlete.get("Club") or None,
+                },
+                "place": place,
+                "timeMs": time_ms,
+                "status": status,
+            }
+        )
+
+    normalized.sort(
+        key=lambda result: (
+            result["place"] is None,
+            result["place"] or 0,
+            result["bib"] if result["bib"] is not None else 0,
+        )
+    )
+    return normalized
 
 
 def normalize_results(rows, contestants, categories, result_race_key):
@@ -495,18 +727,155 @@ def write_json_atomically(path, data):
         temporary_path.unlink(missing_ok=True)
 
 
+def update_nsf_dataset(data, api_key, source_races=None):
+    if source_races is None:
+        source_races = discover_nsf_events(api_key)
+
+    refreshed_events = []
+    total_races = 0
+    total_results = 0
+    for summary in source_races:
+        race_id = str(summary["Id"])
+        print(
+            f"Refreshing NSF-Timing race {summary.get('Name') or race_id}",
+            flush=True,
+        )
+        bootstrap = fetch_nsf_json(f"/GetRaceBootstrap/{race_id}", api_key)
+        race = bootstrap.get("Race") or {}
+
+        athlete_regions = {
+            str(athlete.get("Region") or "")
+            for athlete in (bootstrap.get("Athletes") or [])
+            if athlete.get("Region")
+        }
+        is_south_trondelag = any(
+            "trøndelag" in region.lower() or "trondelag" in region.lower()
+            for region in athlete_regions
+        )
+        organizer = str(race.get("Organizer") or summary.get("Organizer") or "")
+        place = str(race.get("Place") or summary.get("Place") or "")
+        known_south_trondelag = any(
+            token in f"{organizer} {place}".lower()
+            for token in (
+                "byåsen",
+                "byasen",
+                "selbu",
+                "meråker",
+                "meraker",
+                "orkdal",
+                "strindheim",
+                "melhus",
+                "rinkebys",
+                "osmarka",
+                "lierne",
+                "leksvik",
+                "vinne",
+                "nidelv",
+                "utleira",
+                "trondheim",
+            )
+        )
+        if not is_south_trondelag and not known_south_trondelag:
+            continue
+
+        name = race.get("Name") or summary.get("Name")
+        distance_meters = distance_in_meters(name)
+        classes = race.get("Class") or {}
+        if distance_meters is None:
+            for class_record in classes.values():
+                distance_meters = distance_in_meters(
+                    class_record.get("FreeTextDistance")
+                )
+                if distance_meters is not None:
+                    break
+
+        results = normalize_nsf_results(
+            bootstrap,
+            f"nsf-timing:{race_id}",
+        )
+        race_record = {
+            "id": f"nsf-timing:{race_id}",
+            "sourceRaceId": race_id,
+            "sourceUrl": (
+                f"{NSF_API_BASE_URL}/GetRaceBootstrap/{race_id}"
+            ),
+            "name": name,
+            "distanceMeters": distance_meters,
+            "dataStatus": "complete" if results else "source-only",
+            "notes": (
+                [f"Alle {len(results)} normaliserte resultatlinjene fra kilden er med."]
+                if results
+                else ["Kilden oppgir foreløpig ingen normaliserte resultater."]
+            ),
+            "results": results,
+        }
+        event = {
+            "id": f"nsf-timing:{race_id}",
+            "source": {
+                "provider": "nsf-timing",
+                "eventId": race_id,
+                "url": NSF_LIVE_URL,
+            },
+            "name": name,
+            "date": race.get("RaceDateOnly") or summary.get("RaceDateOnly"),
+            "location": {
+                "name": race.get("Place") or summary.get("Place"),
+                "countryCode": race.get("Nation") or summary.get("Nation"),
+            },
+            "races": [race_record],
+        }
+        refreshed_events.append(event)
+        total_races += 1
+        total_results += len(results)
+
+    if not refreshed_events:
+        return 0, 0
+
+    refreshed_events.sort(
+        key=lambda event: (
+            event["date"] or "",
+            event["name"] or "",
+        )
+    )
+    data["events"] = [
+        event
+        for event in data["events"]
+        if event.get("source", {}).get("provider") != "nsf-timing"
+        and not str(event.get("id") or "").startswith("nsf-timing:")
+    ] + refreshed_events
+    return total_races, total_results
+
+
 def main():
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+
     source_event_summaries = discover_eqtiming_events()
     print(
         f"Found {len(source_event_summaries)} eTiming events in the 2025/2026 season",
         flush=True,
     )
-    race_count, result_count = update_dataset(data, source_event_summaries)
+    eq_race_count, eq_result_count = update_dataset(
+        data,
+        source_event_summaries,
+    )
+
+    nsf_api_key = discover_nsf_api_key()
+    nsf_event_summaries = discover_nsf_events(nsf_api_key)
+    print(
+        f"Found {len(nsf_event_summaries)} NSF-Timing races in the 2025/2026 season",
+        flush=True,
+    )
+    nsf_race_count, nsf_result_count = update_nsf_dataset(
+        data,
+        nsf_api_key,
+        nsf_event_summaries,
+    )
+
     write_json_atomically(DATA_PATH, data)
     print(
-        f"Updated {result_count} results across {race_count} eTiming races in "
-        f"{DATA_PATH.relative_to(ROOT)}"
+        f"Updated {eq_result_count} eTiming results across "
+        f"{eq_race_count} races and {nsf_result_count} NSF-Timing results "
+        f"across {nsf_race_count} races in {DATA_PATH.relative_to(ROOT)}"
     )
 
 

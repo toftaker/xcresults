@@ -5,6 +5,7 @@ from unittest.mock import patch
 from scripts.update_results import (
     EVENT_KEY,
     discover_eqtiming_events,
+    normalize_nsf_results,
     normalize_results,
     race_key,
     update_dataset,
@@ -57,6 +58,62 @@ class NormalizeResultsTests(unittest.TestCase):
 
         self.assertIsNone(result["timeMs"])
         self.assertEqual(result["status"], "unknown")
+
+    def test_normalizes_nsf_timing_bootstrap_results(self):
+        bootstrap = {
+            "Race": {
+                "Id": "2446",
+                "Class": {
+                    "123_2446": {
+                        "ClassID": 123,
+                        "Name": "Kvinner senior",
+                        "FreeTextDistance": "5 km",
+                    }
+                }
+            },
+            "Athletes": [
+                {
+                    "ID": "222111_2446",
+                    "FormatedName": "Test Athlete",
+                    "FirstName": "Test",
+                    "LastName": "Athlete",
+                    "Club": "Test Club",
+                    "Region": "Sør-Trøndelag skikrets",
+                }
+            ],
+            "AthleteLevels": [
+                {
+                    "AthleteID": "222111_2446",
+                    "ClassID": "123_2446",
+                }
+            ],
+            "Times": {
+                "58127_2446": {
+                    "1": [
+                        {
+                            "AthleteID": "222111_2446",
+                            "ClassID": 123,
+                            "Startno": 101,
+                            "RankClass": 1,
+                            "RunTimeMS": 920000,
+                            "TimeStatus": "",
+                        }
+                    ]
+                }
+            },
+        }
+
+        results = normalize_nsf_results(
+            bootstrap,
+            "nsf-timing:2446",
+        )
+
+        self.assertEqual(len(results), 1)
+        self.assertEqual(results[0]["id"], "nsf-timing:2446:222111_2446")
+        self.assertEqual(results[0]["category"], "Kvinner senior - 5 km")
+        self.assertEqual(results[0]["athlete"]["club"], "Test Club")
+        self.assertEqual(results[0]["place"], 1)
+        self.assertEqual(results[0]["timeMs"], 920000)
 
     def test_rejects_participant_bib_mismatch(self):
         row = self.make_row()

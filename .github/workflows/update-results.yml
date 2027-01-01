@@ -27,7 +27,7 @@ jobs:
       - name: Test importer
         run: python3 -m unittest discover -s tests -v
 
-      - name: Refresh eTiming sample
+      - name: Refresh eTiming and NSF-Timing results
         run: python3 scripts/update_results.py
 
       - name: Commit changed data
